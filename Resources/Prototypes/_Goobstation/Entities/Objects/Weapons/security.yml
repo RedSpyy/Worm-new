@@ -1,0 +1,38 @@
+- type: entity
+  name: pepper spray
+  id: PepperSpray
+  parent: [SprayBottleBase, BaseSecurityContraband]
+  suffix: Filled
+  description: A small 50u canister of Oleoresin Capsaicin. Capable of blinding and stunning targets who aren't wearing protective gear.
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Specific/Security/pepperspray.rsi
+    layers:
+    - state: icon
+  - type: Item
+    size: Small
+    sprite: _Goobstation/Objects/Specific/Security/pepperspray.rsi
+  - type: Solution
+    solution:
+      maxVol: 50
+      reagents:
+      - ReagentId: TearSpray
+        Quantity: 50
+  - type: ItemToggle
+    soundActivate:
+      path: /Audio/Machines/button.ogg
+      params:
+        variation: 0.125
+        volume: -4
+    soundDeactivate:
+      path: /Audio/Machines/button.ogg
+      params:
+        variation: 0.125
+        volume: -4
+    verbToggleOn: fire-extinguisher-component-verb-remove
+    verbToggleOff: fire-extinguisher-component-verb-engage
+  - type: SpraySafety
+  - type: Tag
+    tags:
+    - Spray
+    - SecBeltEquip
