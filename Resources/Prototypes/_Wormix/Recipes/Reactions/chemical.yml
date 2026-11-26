@@ -1,0 +1,11 @@
+- type: reaction
+  id: TearSpray
+  reactants:
+    CapsaicinOil:
+      amount: 1
+    Water:
+      amount: 2
+    Acetone:
+      amount: 1
+  products:
+    TearSpray: 4
