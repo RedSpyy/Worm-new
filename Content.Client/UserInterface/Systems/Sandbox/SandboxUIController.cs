@@ -1,10 +1,13 @@
 using System.Numerics;
+using Content.Client._ADT.SpawnMenu; // ADT-Tweak
 using Content.Client.Administration.Managers;
 using Content.Client.Gameplay;
 using Content.Client.Sandbox;
 using Content.Client.UserInterface.Controls;
 using Content.Client.UserInterface.Systems.DecalPlacer;
 using Content.Client.UserInterface.Systems.Sandbox.Windows;
+using Content.Shared.Eye; // Wormix
+using Content.Shared.SubFloor; // Wormix
 using Content.Shared.Input;
 using JetBrains.Annotations;
 using Robust.Client.Input;
@@ -38,6 +41,11 @@ public sealed partial class SandboxUIController : UIController, IOnStateChanged<
     private EntitySpawningUIController EntitySpawningController => UIManager.GetUIController<EntitySpawningUIController>();
     private TileSpawningUIController TileSpawningController => UIManager.GetUIController<TileSpawningUIController>();
     private DecalPlacerUIController DecalPlacerController => UIManager.GetUIController<DecalPlacerUIController>();
+    // ADT-Tweak-Start
+    private ADTEntitySpawningUIController ADTEntitySpawningController => UIManager.GetUIController<ADTEntitySpawningUIController>();
+    private ADTTileSpawningUIController ADTTileSpawningController => UIManager.GetUIController<ADTTileSpawningUIController>();
+    private ADTDecalSpawningUIController ADTDecalSpawningController => UIManager.GetUIController<ADTDecalSpawningUIController>();
+    // ADT-Tweak-End
 
     private MenuButton? SandboxButton => UIManager.GetActiveUIWidgetOrNull<MenuBar.Widgets.GameTopMenuBar>()?.SandboxButton;
 
@@ -53,7 +61,7 @@ public sealed partial class SandboxUIController : UIController, IOnStateChanged<
             {
                 if (!_admin.CanAdminPlace())
                     return;
-                EntitySpawningController.ToggleWindow();
+                ADTEntitySpawningController.ToggleWindow(); // ADT-Tweak
             }));
         _input.SetInputCommand(ContentKeyFunctions.OpenSandboxWindow,
             InputCmdHandler.FromDelegate(_ => ToggleWindow()));
@@ -62,14 +70,14 @@ public sealed partial class SandboxUIController : UIController, IOnStateChanged<
             {
                 if (!_admin.CanAdminPlace())
                     return;
-                TileSpawningController.ToggleWindow();
+                ADTTileSpawningController.ToggleWindow(); // ADT-Tweak
             }));
         _input.SetInputCommand(ContentKeyFunctions.OpenDecalSpawnWindow,
             InputCmdHandler.FromDelegate(_ =>
             {
                 if (!_admin.CanAdminPlace())
                     return;
-                DecalPlacerController.ToggleWindow();
+                ADTDecalSpawningController.ToggleWindow(); // ADT-Tweak
             }));
 
         CommandBinds.Builder
@@ -125,9 +133,11 @@ public sealed partial class SandboxUIController : UIController, IOnStateChanged<
                 _console.ExecuteCommand($"rmcomp {pnent.Id} StationAiOverlay");
         };
         _window.RespawnButton.OnPressed += _ => _sandbox.Respawn();
-        _window.SpawnTilesButton.OnPressed += _ => TileSpawningController.ToggleWindow();
-        _window.SpawnEntitiesButton.OnPressed += _ => EntitySpawningController.ToggleWindow();
-        _window.SpawnDecalsButton.OnPressed += _ => DecalPlacerController.ToggleWindow();
+        // ADT-Tweak-Start
+        _window.SpawnTilesButton.OnPressed += _ => ADTTileSpawningController.ToggleWindow();
+        _window.SpawnEntitiesButton.OnPressed += _ => ADTEntitySpawningController.ToggleWindow();
+        _window.SpawnDecalsButton.OnPressed += _ => ADTDecalSpawningController.ToggleWindow();
+        // ADT-Tweak-End
         _window.GiveFullAccessButton.OnPressed += _ => _sandbox.GiveAdminAccess();
         _window.GiveAghostButton.OnPressed += _ => _sandbox.GiveAGhost();
         _window.ToggleLightButton.OnToggled += _ => _sandbox.ToggleLight();
@@ -135,6 +145,15 @@ public sealed partial class SandboxUIController : UIController, IOnStateChanged<
         _window.ToggleShadowsButton.OnToggled += _ => _sandbox.ToggleShadows();
         _window.SuicideButton.OnPressed += _ => _sandbox.Suicide();
         _window.ToggleSubfloorButton.OnPressed += _ => _sandbox.ToggleSubFloor();
+        // Wormix-start
+        _window.ShowWiresButton.OnPressed += _ => _sandbox.ToggleSubfloorCategory("wires");
+        _window.ShowPipesButton.OnPressed += _ => _sandbox.ToggleSubfloorCategory("pipes");
+        _window.ShowDisposalsButton.OnPressed += _ => _sandbox.ToggleSubfloorCategory("disposals");
+        _window.ShowDeviceLinksButton.OnPressed += _ =>
+        {
+            _window.ShowDeviceLinksButton.Pressed = _sandbox.ToggleDeviceLinks();
+        };
+        // Wormix-end
         _window.ShowMarkersButton.OnPressed += _ => _sandbox.ShowMarkers();
         _window.ShowBbButton.OnPressed += _ => _sandbox.ShowBb();
         _window.ToggleThermalVisionButton.OnToggled += _ => _sandbox.ToggleThermalVision();
@@ -182,6 +201,11 @@ public sealed partial class SandboxUIController : UIController, IOnStateChanged<
     {
         _window?.Close();
         EntitySpawningController.CloseWindow();
+        // ADT-Tweak-Start
+        ADTEntitySpawningController.CloseWindow();
+        ADTTileSpawningController.CloseWindow();
+        ADTDecalSpawningController.CloseWindow();
+        // ADT-Tweak-End
         TileSpawningController.CloseWindow();
     }
 
@@ -208,13 +232,18 @@ public sealed partial class SandboxUIController : UIController, IOnStateChanged<
 
     #region Buttons
 
-    public void SetToggleSubfloors(bool value)
+    // Wormix-start
+    public void SetSubfloorState(VisibilityFlags layers)
     {
         if (_window == null)
             return;
 
-        _window.ToggleSubfloorButton.Pressed = value;
+        _window.ToggleSubfloorButton.Pressed = (layers & SubfloorCategories.All) == SubfloorCategories.All;
+        _window.ShowWiresButton.Pressed = (layers & VisibilityFlags.SubfloorWires) != 0;
+        _window.ShowPipesButton.Pressed = (layers & VisibilityFlags.SubfloorPipes) != 0;
+        _window.ShowDisposalsButton.Pressed = (layers & VisibilityFlags.SubfloorDisposals) != 0;
     }
+    // Wormix-end
 
     #endregion
 }
