@@ -14,6 +14,14 @@
   - WLLawyerGlasses # WL-Changes: Glasses add
   - Glasses # WL-Changes: Eyes add
   - GroupSpeciesBreathTool
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 #Law
 
@@ -29,6 +37,14 @@
   - Survival
   - Trinkets
   - GroupSpeciesBreathTool
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 # Engineering
 - type: roleLoadout
@@ -47,6 +63,14 @@
   - WLNeck # WL-Changes: Neck add
   - Glasses # WL-Changes: Eyes add
   - GroupSpeciesBreathTool
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 # Science
 - type: roleLoadout
@@ -66,6 +90,14 @@
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 # Security
 - type: roleLoadout
@@ -85,6 +117,14 @@
   - PilotBadges # WL-Changes
   - GroupSpeciesBreathTool
   - Glasses # WL-Changes: Eyes add
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 - type: roleLoadout
   id: JobBrigmedic
@@ -104,6 +144,14 @@
   - BrigMedicBadges # WL-Changes
   - GroupSpeciesBreathTool
   - Glasses # WL-Changes: Eyes add
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 - type: roleLoadout
   id: JobSeniorOfficer
@@ -122,6 +170,14 @@
   - InstructorBadges # WL-Changes
   - GroupSpeciesBreathToolSecurity
   - Glasses # WL-Changes: Eyes add
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 # Medical
 - type: roleLoadout
@@ -142,3 +198,11 @@
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathToolMedical
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
