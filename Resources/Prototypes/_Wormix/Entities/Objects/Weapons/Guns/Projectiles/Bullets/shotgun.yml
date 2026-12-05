@@ -1,0 +1,22 @@
+- type: entity
+  parent: BaseBullet
+  id: PelletShotgunBeanbagSmall
+  categories: [ HideSpawnMenu ]
+  name: rubber pellet (.50)
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 4
+  - type: StaminaDamageOnCollide
+    damage: 10
+
+- type: entity
+  parent: PelletShotgun
+  id: PelletShotgunBeanbagSmallSpread
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: ProjectileSpread
+    proto: PelletShotgunBeanbagSmall
+    count: 6
+    spread: 15

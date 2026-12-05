@@ -1,0 +1,19 @@
+- type: entity
+  parent: AmmoProviderShotgunShell
+  id: BoxBeanbagSmall
+  name: ammunition box (.50 rubber pellet)
+  description: A cardboard box of .50 shotgun shells. Intended to hold less-than-lethal beanbag ammunition.
+  components:
+    - type: BallisticAmmoProvider
+      proto: ShellShotgunBeanbagSmall
+    - type: MagazineVisuals
+      magState: mag-beanbag
+      steps: 5
+      zeroVisible: false
+    - type: Sprite
+      layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-beanbag-1
+        map: ["enum.GunVisualLayers.Mag"]
+      - state: beanbag

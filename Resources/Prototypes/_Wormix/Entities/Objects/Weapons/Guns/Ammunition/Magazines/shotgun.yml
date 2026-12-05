@@ -1,0 +1,24 @@
+- type: entity
+  parent: BaseMagazineShotgun
+  id: MagazineShotgunBeanbagSmall
+  name: ammo drum (.50 rubber pellet)
+  description: A large drum magazine used by some military-grade automatic shotguns. Intended to hold less-than-lethal beanbag ammunition.
+  components:
+  - type: BallisticAmmoProvider
+    proto: ShellShotgunBeanbagSmall
+  - type: Sprite
+    layers:
+    - state: beanbag
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      - state: inhand-left-stripe
+        color: "#30722d"
+      right:
+      - state: inhand-right-mag
+      - state: inhand-right-stripe
+        color: "#30722d"

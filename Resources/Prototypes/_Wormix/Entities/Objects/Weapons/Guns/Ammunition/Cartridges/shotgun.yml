@@ -1,0 +1,14 @@
+- type: entity
+  parent: [ ShellShotgunBeanbag, BaseSecurityContraband]
+  id: ShellShotgunBeanbagSmall
+  name: shell (.50 rubber pellet)
+  description: The standard cartridge used by most modern shotguns. Beanbag ammunition contains a single less-than-lethal projectile that can stun targets.
+  components:
+  - type: Sprite
+    layers:
+      - state: beanbag
+        map: [ "enum.AmmoVisualLayers.Base" ]
+  - type: CartridgeAmmo
+    proto: PelletShotgunBeanbagSmallSpread
+  - type: SpentAmmoVisuals
+    state: "beanbag"
