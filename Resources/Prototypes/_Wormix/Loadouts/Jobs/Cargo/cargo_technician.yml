@@ -1,0 +1,41 @@
+# Головной убор
+- type: loadout
+  id: CargoTechnicianHeadMail
+  equipment:
+    head: ClothingHeadMailCarrier
+
+
+
+# Комбинезон
+- type: loadout # goob
+  id: CargoTechMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryCargo
+
+- type: loadout
+  id: CargoTechnicianJumpsuitMail
+  equipment:
+    jumpsuit: ClothingUniformMailCarrier
+
+- type: loadout
+  id: CargoTechnicianOveralls
+  equipment:
+    jumpsuit: ClothingUniformOverallsCargo
+
+- type: loadout
+  id: CargoTechnicianWintercoatMail
+  equipment:
+    outerClothing: ClothingOuterWinterCoatMail
+
+- type: loadout
+  id: MailCarrierMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryMailCarrier
+
+
+
+# Верхняя одежда
+- type: loadout
+  id: CargoTechnicianJumpskirtMail
+  equipment:
+    jumpsuit: ClothingUniformSkirtMailCarrier

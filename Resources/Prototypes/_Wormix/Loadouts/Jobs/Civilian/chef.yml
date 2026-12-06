@@ -1,0 +1,10 @@
+# Комбинезон
+- type: loadout
+  id: ChefJumpskirtGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtChef
+
+- type: loadout
+  id: ChefJumpsuitGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitChef

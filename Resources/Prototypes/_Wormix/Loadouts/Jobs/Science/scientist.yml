@@ -1,0 +1,21 @@
+# Шея
+- type: loadout
+  id: SeniorResearcherMJ
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorResearcher
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitarySeniorResearcher
+
+
+
+# Комбинезон
+- type: loadout # goob
+  id: ResearchMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryScientist
+
+- type: loadout # goob
+  id: ScientistFormal
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitScientistFormal

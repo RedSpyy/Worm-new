@@ -1,0 +1,16 @@
+# Шея
+- type: loadout # Goobstation - Ensembles
+  id: ChiefMedicalOfficerEnsemble
+  equipment:
+    neck: ClothingNeckEnsembleChiefMedicalOfficer
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterCMO
+
+
+
+# Комбинезон
+- type: loadout # goob
+  id: CMOMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryCMO

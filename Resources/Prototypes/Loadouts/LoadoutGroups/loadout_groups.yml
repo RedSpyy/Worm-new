@@ -2480,12 +2480,11 @@
   name: loadout-group-chief-engineer-neck
   minLimit: 0
   loadouts:
-  - ClothingNeckCloakGreenCe
-  - ClothingNeckCloakWhiteCe
-  - ClothingNeckEnsembleChiefEngineerGreen
-  - ClothingNeckEnsembleChiefEngineerWhite
-  - ClothingNeckMantleOrangeCE
-  - ClothingNeckMantleWhiteCE
+  - CloakGreenCE
+  - CloakWhiteCE
+  - EnsembleChiefEngineerGreen
+  - EnsembleChiefEngineerWhite
+  - MantleOrangeCE
   - ChiefEngineerCloak
   - ChiefEngineerMantle
 

@@ -1,0 +1,16 @@
+# Комбинезон
+- type: loadout # goob
+  id: ParamedMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryParamedic
+
+
+
+# Верхняя одежда
+- type: loadout
+  id: ParamedicDavidsJacket
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: CyberParamedic
+  equipment:
+    outerClothing: ClothingOuterDavidsJacket

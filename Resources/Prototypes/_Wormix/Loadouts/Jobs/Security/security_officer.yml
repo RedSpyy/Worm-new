@@ -1,0 +1,88 @@
+# Головной убор
+- type: loadout # Goobstation
+  id: SecurityHelmetAlt
+  equipment:
+    head: ClothingHeadHelmetBasicAlt
+
+- type: loadout
+  id: SideCap
+  equipment:
+    head: ClothingHeadHatPilotkaSec
+
+# Шея
+- type: loadout
+  id: ClothingNeckCWPSec
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorOfficer
+  equipment:
+    neck: ClothingNeckCWPSec
+
+- type: loadout
+  id: ClothingNeckMantleVeteranSecurity
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: VeteranOfficer
+  equipment:
+    neck: ClothingNeckMantleVeteranSecurity
+
+
+
+# Комбинезон
+- type: loadout
+  id: SecurityMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitarySecurity
+
+- type: loadout
+  id: SecurityMJSenior
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorOfficer
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitarySecuritySeniorOfficer
+
+- type: loadout
+  id: VeteranOfficerBlackJumpsuit
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: VeteranOfficer
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitVeteranSecurity
+
+
+
+# Верхняя одежда
+- type: loadout
+  id: VeteranOfficerArmor
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: VeteranOfficer
+  equipment:
+    outerClothing: ClothingOuterArmorVeteranSecurity
+
+- type: loadout
+  id: WinterCoatSeniorSecArmored
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorOfficer
+  equipment:
+    outerClothing: ClothingOuterWinterSeniorSecArmored
+
+- type: loadout
+  id: SecurityOfficerWintercoatGoob
+  equipment:
+    outerClothing: ClothingOuterWinterSecArmored # Goobstation
+
+
+
+# Обувь
+- type: loadout
+  id: JackBootsGoob
+  equipment:
+    shoes: ClothingShoesBootsJack # Goobstation
+
+- type: loadout
+  id: SecurityWinterBootsGoob
+  equipment:
+    shoes: ClothingShoesWinterCombatBoots # Goobstation

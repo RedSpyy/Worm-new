@@ -1,0 +1,38 @@
+# Шея
+- type: loadout # Goobstation - Ensembles
+  id: ResearchDirectorEnsemble
+  equipment:
+    neck: ClothingNeckEnsembleResearchDirector
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterRD
+
+- type: loadout
+  id: ResearchDirectorLabCoatPurple
+  equipment:
+    outerClothing: ClothingOuterCoatRDPurple
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: MasterRD
+
+
+# Комбинезон
+- type: loadout
+  id: RDSummerShirt
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitRDSummer
+
+- type: loadout
+  id: ResearchDirectorJumpskirtAlt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtResearchDirectorAlt
+
+- type: loadout
+  id: ResearchDirectorJumpsuitAlt
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitResearchDirectorAlt
+
+- type: loadout # goob
+  id: ResearchDirectorMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryResearchDirector

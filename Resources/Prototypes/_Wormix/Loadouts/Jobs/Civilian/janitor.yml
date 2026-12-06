@@ -1,0 +1,8 @@
+# Головной убор
+- type: loadout
+  id: JanitorHeadSenior
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorJanitorial
+  equipment:
+    head: ClothingHeadHatJanitorCap

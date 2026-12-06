@@ -1,0 +1,16 @@
+# Головной убор
+- type: loadout
+  id: BotanistBeret
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: MasterBotanist
+  equipment:
+    head: ClothingHeadHatBeretSeniorBotanist
+
+
+
+# Комбинезон
+- type: loadout # goob
+  id: HydroMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryHydroponics

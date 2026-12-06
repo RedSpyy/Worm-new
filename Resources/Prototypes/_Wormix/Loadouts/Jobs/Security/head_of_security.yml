@@ -1,0 +1,59 @@
+# Головной убор
+- type: loadout
+  id: HeadofSecuritySpecialBeret
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: MasterHoS
+  equipment:
+    head: ClothingHeadHatBeretHeadOfSecurityAdvanced
+
+
+
+# Шея
+- type: loadout # Goobstation - Ensembles
+  id: HeadOfSecurityEnsemble
+  equipment:
+    neck: ClothingNeckEnsembleHeadOfSecurity
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterHoS
+
+
+
+# Комбинезон
+- type: loadout
+  id: HoSSummerShirt
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSSummer
+
+- type: loadout
+  id: HoSMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryHoS
+
+
+
+# Верхняя одежда
+- type: loadout
+  id: HeadofSecurityGreatCoat
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: MasterHoS
+  equipment:
+    outerClothing: ClothingOuterArmorHoSExperimental
+
+- type: loadout
+  id: HeadofSecurityVestWeb
+  equipment:
+    outerClothing: ClothingOuterArmorHoSVestWeb
+
+
+
+# Обувь
+- type: loadout
+  id: AdvancedJackBoots
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: MasterHoS
+  equipment:
+    shoes: ClothingShoesBootsJackAdvanced

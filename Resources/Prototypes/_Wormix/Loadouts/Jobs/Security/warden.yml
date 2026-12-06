@@ -1,0 +1,16 @@
+# Комбинезон
+- type: loadout
+  id: WardenMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryWarden
+
+
+
+# Верхняя одежда
+- type: loadout
+  id: WardenCoatBlue
+  equipment:
+    outerClothing: ClothingOuterCoatWardenBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorWarden

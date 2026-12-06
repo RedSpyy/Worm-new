@@ -1,0 +1,21 @@
+# Шея
+- type: loadout # Goobstation - Ensembles
+  id: QuartermasterEnsemble
+  equipment:
+    neck: ClothingNeckEnsembleQuarterMaster
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterQM
+
+
+
+# Комбинезон
+- type: loadout
+  id: QMSummerShirt
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitQMSummer
+
+- type: loadout # goob
+  id: QuartermasterMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryQM

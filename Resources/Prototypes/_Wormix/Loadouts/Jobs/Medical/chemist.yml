@@ -1,0 +1,5 @@
+# Комбинезон
+- type: loadout # goob
+  id: ChemistMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryChemistry

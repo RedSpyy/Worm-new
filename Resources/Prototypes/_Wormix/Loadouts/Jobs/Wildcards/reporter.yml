@@ -1,0 +1,15 @@
+# Комбинезон
+- type: loadout
+  id: JournalistJumpsuitGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitJournalist
+
+- type: loadout
+  id: ReporterDress
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtReporter
+
+- type: loadout
+  id: ReporterJumpsuitGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitReporter
