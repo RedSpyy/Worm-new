@@ -9,17 +9,6 @@
 
 
 
-# Маска
-- type: loadout
-  id: CaptainMask
-  equipment:
-    mask: FoodSnackLollypopCaptain
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: MasterCap
-
-
-
 # Шея
 - type: loadout # Goobstation - Ensembles
   id: CaptainEnsemble
@@ -54,14 +43,6 @@
 
 
 # Верхняя одежда
-- type: loadout
-  id: CaptainJacket
-  equipment:
-    outerClothing: ClothingOuterCapJacket
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: MasterCap
-
 - type: loadout
   id: CaptainWintercoatGoob
   equipment:

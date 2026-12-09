@@ -258,7 +258,6 @@
   id: CaptainOuterClothing
   name: loadout-group-captain-outerclothing
   loadouts:
-  - CaptainJacket
   - CaptainWintercoatGoob
   - CaptainOuterClothing
   - CaptainCoat # Corvax-Loadouts
@@ -3589,7 +3588,6 @@
   name: loadout-group-security-head
   minLimit: 0
   loadouts:
-  - SecurityHelmetAlt
   - SideCap
   - SecurityHelmet
   - SecurityBeret
@@ -3666,7 +3664,6 @@
   id: SecurityShoes
   name: loadout-group-security-shoes
   loadouts:
-  - JackBootsGoob
   - SecurityWinterBootsGoob
   - JackSecBoots # Corvax
   - JackBoots

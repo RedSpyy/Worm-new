@@ -3,7 +3,6 @@
   id: JobCaptain
   groups:
   - CaptainGloves # Wormix: ported from Goobstation
-  - CaptainMask # Wormix: ported from Goobstation
   - CaptainShoes # Wormix: ported from Goobstation
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
@@ -768,7 +767,6 @@
 - type: roleLoadout
   id: JobDetective
   groups:
-  - DetectiveGloves # Wormix: ported from Goobstation
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - DetectiveHead

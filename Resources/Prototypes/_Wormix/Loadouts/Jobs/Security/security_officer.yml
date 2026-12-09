@@ -1,9 +1,4 @@
 # Головной убор
-- type: loadout # Goobstation
-  id: SecurityHelmetAlt
-  equipment:
-    head: ClothingHeadHelmetBasicAlt
-
 - type: loadout
   id: SideCap
   equipment:
@@ -77,11 +72,6 @@
 
 
 # Обувь
-- type: loadout
-  id: JackBootsGoob
-  equipment:
-    shoes: ClothingShoesBootsJack # Goobstation
-
 - type: loadout
   id: SecurityWinterBootsGoob
   equipment:

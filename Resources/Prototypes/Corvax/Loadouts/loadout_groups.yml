@@ -242,7 +242,6 @@
   name: loadout-group-pilot-head
   minLimit: 0
   loadouts:
-  - SecurityHelmetAlt
   - SideCap
   - SecurityPilotBeret
   - TrooperHat
@@ -301,7 +300,6 @@
   id: BrigmedicJumpsuit
   name: loadout-group-brigmedic-jumpsuit
   loadouts:
-  - BrigmedicMJ
   # WL-change-start: wardrobe refresh
   - ClassicBlackShirtBlackPants
   - ClassicBlackShirtDarkPants

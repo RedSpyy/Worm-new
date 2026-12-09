@@ -28,12 +28,6 @@
   loadouts:
   - CaptainGloves
 
-- type: loadoutGroup
-  id: CaptainMask
-  name: loadout-group-captain-mask
-  minLimit: 0
-  loadouts:
-  - CaptainMask
 
 - type: loadoutGroup
   id: CaptainShoes
@@ -44,13 +38,6 @@
   - CaptainLeatherShoes
   - CaptainHeels
 
-- type: loadoutGroup
-  id: DetectiveGloves
-  name: loadout-group-detective-gloves
-  minLimit: 1
-  maxLimit: 1
-  loadouts:
-  - DetectiveGloves
 
 - type: loadoutGroup
   id: HeadofSecurityShoes
