@@ -222,7 +222,6 @@
   id: CaptainJumpsuit
   name: loadout-group-captain-jumpsuit
   loadouts:
-  - CaptainJumpsuitMilitary
   - CaptainSummerShirt
   - CaptainJumpsuit
   - CaptainJumpskirt
@@ -298,7 +297,6 @@
   id: HoPJumpsuit
   name: loadout-group-hop-jumpsuit
   loadouts:
-  - HoPJumpsuitMilitary
   - HoPSummerShirt
   - HoPJumpsuit
   - HoPJumpskirt
@@ -580,7 +578,6 @@
   - BartenderJumpskirtGoob
   - BartenderJumpsuitGoob
   - BartenderJumpsuitPurpleGoob
-  - ServiceMJ
   # WL-change-start: wardrobe refresh
   - ClassicWhiteShirtBlackPants
   - ClassicBlackShirtBlackPants
@@ -750,7 +747,6 @@
   loadouts:
   - ChefJumpskirtGoob
   - ChefJumpsuitGoob
-  - ServiceMJ
   # WL-change-start: wardrobe refresh
   - ClassicWhiteShirtBlackPants
   - ClassicBlackShirtBlackPants
@@ -900,8 +896,7 @@
   - CuratorJumpskirtGoob
   - CuratorJumpsuitGoob
   - LibrarianJumpskirtGoob
-  - LibrarianJumpsuitGoob
-  - ServiceMJ
+  - LibrarianJumpsuitGoob\
   # WL-change-start: wardrobe refresh
   - ClassicWhiteShirtTanPants
   - ClassicWhiteShirtRedPants
@@ -965,7 +960,6 @@
   id: LawyerJumpsuit
   name: loadout-group-lawyer-jumpsuit
   loadouts:
-  - ServiceMJ
   # WL-change-start: wardrobe refresh
   - ClassicBlackShirtBlackPants
   - ClassicBlackShirtBluePants
@@ -1052,7 +1046,6 @@
   id: ChaplainJumpsuit
   name: loadout-group-chaplain-jumpsuit
   loadouts:
-  - ServiceMJ
   - ChaplainJumpsuit
   - ChaplainJumpskirt
   - ChaplainRobesLight
@@ -1239,7 +1232,6 @@
   id: JanitorJumpsuit
   name: loadout-group-janitor-jumpsuit
   loadouts:
-  - ServiceMJ
   - JanitorJumpsuit
   - JanitorJumpskirt
 # WL-Change-start
@@ -1406,8 +1398,6 @@
   id: BotanistJumpsuit
   name: loadout-group-botanist-jumpsuit
   loadouts:
-  - HydroMJ
-  - ServiceMJ
   - BotanistJumpsuit
   - BotanistJumpskirt
   - BotanistOveralls
@@ -1930,7 +1920,6 @@
   id: MusicianJumpsuit
   name: loadout-group-musician-jumpsuit
   loadouts:
-  - ServiceMJ
   - MusicianJumpsuit
   - MusicianJumpskirt
 # WL-Change-start
@@ -2197,11 +2186,9 @@
   id: CargoTechnicianJumpsuit
   name: loadout-group-cargo-technician-jumpsuit
   loadouts:
-  - CargoTechMJ
   - CargoTechnicianJumpskirtMail
   - CargoTechnicianJumpsuitMail
   - CargoTechnicianOveralls
-  - MailCarrierMJ
   - CargoTechnicianJumpsuit
   - CargoTechnicianJumpskirt
   - ClothingUniformJumpsuitPostman # WL-Changes
@@ -2426,7 +2413,6 @@
   name: loadout-group-chief-engineer-jumpsuit
   loadouts:
   - CESummerShirt
-  - ChiefEngineerMJ
   - ChiefEngineerJumpsuit
   - ChiefEngineerJumpskirt
   - ChiefEngineerTurtleneck
@@ -2511,7 +2497,6 @@
   id: TechnicalAssistantJumpsuit
   name: loadout-group-technical-assistant-jumpsuit
   loadouts:
-  - EngiMJ
   - YellowJumpsuit
   - YellowJumpskirt
   - EngineerAssistantJumpsuitCasual #WL Workers Lyvsi engi resprite
@@ -2666,7 +2651,6 @@
   id: StationEngineerJumpsuit
   name: loadout-group-station-engineer-jumpsuit
   loadouts:
-  - EngiMJ
   - StationEngineerJumpsuitCasual
   - StationEngineerJumpsuit
   - StationEngineerJumpskirt
@@ -2842,7 +2826,6 @@
   id: AtmosphericTechnicianJumpsuit
   name: loadout-group-atmospheric-technician-jumpsuit
   loadouts:
-  - AtmosMJ
   - AtmosphericTechnicianJumpsuit
   - AtmosphericTechnicianJumpskirt
   - AtmosphericTechnicianJumpsuitCasual
@@ -3149,7 +3132,6 @@
   id: ScientistJumpsuit
   name: loadout-group-scientist-jumpsuit
   loadouts:
-  - ResearchMJ
   - ScientistFormal
   - SeniorResearcherMJ
   - ScientistJumpsuit
@@ -3340,7 +3322,6 @@
   id: ResearchAssistantJumpsuit
   name: loadout-group-research-assistant-jumpsuit
   loadouts:
-  - ResearchMJ
   #WL-Changes: Student uniform start
   - StudentJumpsuit
   - StudentJumpskirt
@@ -3492,7 +3473,6 @@
   id: HeadofSecurityJumpsuit
   name: loadout-group-head-of-security-jumpsuit
   loadouts:
-  - HoSMJ
   - HoSSummerShirt
   - HeadofSecurityJumpsuit
   - HeadofSecurityJumpskirt
@@ -3563,7 +3543,6 @@
   id: WardenJumpsuit
   name: loadout-group-warden-jumpsuit
   loadouts:
-  - WardenMJ
   - WardenJumpsuit
   - WardenJumpskirt
   - JumpsuitSeniorDSS # WL-Changes: DSS adding, WL-redo-427-resprite
@@ -3600,8 +3579,6 @@
   id: SecurityJumpsuit
   name: loadout-group-security-jumpsuit
   loadouts:
-  - SecurityMJ
-  - SecurityMJSenior
   - VeteranOfficerBlackJumpsuit
   # WL-change-start: wardrobe refresh
   - ClassicBlackShirtBlackPants
@@ -3775,7 +3752,6 @@
   id: SecurityCadetJumpsuit
   name: loadout-group-security-cadet-jumpsuit
   loadouts:
-  - RedMJ
   # WL-change-start: wardrobe refresh
   - ClassicBlackShirtBlackPants
   - ClassicBlackShirtDarkPants
