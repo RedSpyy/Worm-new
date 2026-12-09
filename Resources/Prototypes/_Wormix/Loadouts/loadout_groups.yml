@@ -43,7 +43,6 @@
   id: HeadofSecurityShoes
   name: loadout-group-hos-shoes
   loadouts:
-  - JackBootsGoob
   - SecurityWinterBootsGoob
   - AdvancedJackBoots
 
@@ -66,7 +65,6 @@
   - ShaftMinerJumpsuit # Wormix: no lavaland role here, available to salvage specialists
   - ShaftMinerJumpskirt
   - ShaftMinerOveralls
-  - ShaftMinerMJ
 
 - type: loadoutGroup
   id: SalvageSpecialistNeck

@@ -2,8 +2,6 @@
 - type: roleLoadout
   id: JobCaptain
   groups:
-  - CaptainGloves # Wormix: ported from Goobstation
-  - CaptainShoes # Wormix: ported from Goobstation
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - CaptainHead
@@ -11,6 +9,8 @@
   - CaptainJumpsuit
   - CaptainBackpack
   - CaptainOuterClothing
+  - CaptainGloves # Wormix: ported from Goobstation
+  - CaptainShoes # Wormix: ported from Goobstation
   - AssistiveItems
   - Survival
   - Trinkets
@@ -30,7 +30,6 @@
 - type: roleLoadout
   id: JobHeadOfPersonnel
   groups:
-  - HoPGloves # Wormix: ported from Goobstation
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - GroupTankHarness
@@ -39,6 +38,7 @@
   - HoPJumpsuit
   - HoPBackpack
   - HoPOuterClothing
+  - HoPGloves # Wormix: ported from Goobstation
   - Glasses
   - AssistiveItems
   - Survival
@@ -453,11 +453,11 @@
 - type: roleLoadout
   id: JobSalvageSpecialist
   groups:
-  - SalvageSpecialistJumpsuit # Wormix: ported from Goobstation
   - SalvageSpecialistNeck # Wormix: ported from Goobstation
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - GroupTankHarness
+  - SalvageSpecialistJumpsuit # Wormix: ported from Goobstation
   - SalvageSpecialistBackpack
   - SalvageSpecialistOuterClothing
   - SalvageSpecialistShoes
@@ -675,7 +675,6 @@
 - type: roleLoadout
   id: JobHeadOfSecurity
   groups:
-  - HeadofSecurityShoes # Wormix: ported from Goobstation
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - HeadofSecurityHead
@@ -684,7 +683,7 @@
   - SecurityBackpack
   - SecurityBelt
   - HeadofSecurityOuterClothing
-  - SecurityShoes
+  - HeadofSecurityShoes # Wormix: ported from Goobstation
   - AssistiveItems
   - SurvivalSecurity
   - Trinkets
@@ -737,10 +736,10 @@
 - type: roleLoadout
   id: JobSecurityOfficer
   groups:
-  - SecurityNeck # Wormix: ported from Goobstation
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - SecurityHead
+  - SecurityNeck # Wormix: ported from Goobstation
   - SecurityJumpsuit
   - SecurityBackpack
   - SecurityOuterClothing

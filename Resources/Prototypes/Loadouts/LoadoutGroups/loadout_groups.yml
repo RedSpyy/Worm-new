@@ -222,7 +222,6 @@
   id: CaptainJumpsuit
   name: loadout-group-captain-jumpsuit
   loadouts:
-  - CaptainSummerShirt
   - CaptainJumpsuit
   - CaptainJumpskirt
   - CaptainFormalSuit
@@ -232,6 +231,7 @@
   - CaptainJumpskirtTurtleneck
   - CaptainJumpsuitRoyal
   # Corvax-Loadouts-End
+  - CaptainSummerShirt # Wormix-Edit
 
 - type: loadoutGroup
   id: CaptainNeck
@@ -297,13 +297,13 @@
   id: HoPJumpsuit
   name: loadout-group-hop-jumpsuit
   loadouts:
-  - HoPSummerShirt
   - HoPJumpsuit
   - HoPJumpskirt
   # Corvax-Loadouts-Start
   - HoPJumpsuitTurtleneck
   - HoPJumpskirtTurtleneck
   # Corvax-Loadouts-End
+  - HoPSummerShirt # Wormix-Edit
 
 - type: loadoutGroup
   id: HoPNeck
@@ -334,7 +334,6 @@
   name: loadout-group-hop-outerclothing
   minLimit: 0
   loadouts:
-  - HoPLongcoat
   - HoPWintercoat
 
 #- type: loadoutGroup
@@ -348,26 +347,6 @@
   id: PassengerJumpsuit
   name: loadout-group-passenger-jumpsuit
   loadouts:
-  - BlackMJ
-  - BlackMJAlt
-  - BlueMJ
-  - BrownMJ
-  - ContractorJumpsuit
-  - ContractorJumpsuitTac
-  - DarkBlueMJ
-  - DarkGreenMJ
-  - GreenMJ
-  - GreyMJ
-  - JumpsuitRecruit
-  - LightBrownMJ
-  - MaroonMJ
-  - OrangeMJ
-  - PinkMJ
-  - PurpleMJ
-  - QuarterzipJumpsuit
-  - RedMJ
-  - TealMJ
-  - YellowMJ
   - GreyJumpsuit
   - GreyJumpskirt
   - AncientJumpsuit
@@ -500,6 +479,26 @@
   - ClassicWhiteShirtRedPants
   - ClassicWhiteShirtTanPants
   # WL-change-end
+  - BlackMJ
+  - BlackMJAlt
+  - BlueMJ
+  - BrownMJ
+  - ContractorJumpsuit
+  - ContractorJumpsuitTac
+  - DarkBlueMJ
+  - DarkGreenMJ
+  - GreenMJ
+  - GreyMJ
+  - JumpsuitRecruit
+  - LightBrownMJ
+  - MaroonMJ
+  - OrangeMJ
+  - PinkMJ
+  - PurpleMJ
+  - QuarterzipJumpsuit
+  - RedMJ
+  - TealMJ
+  - YellowMJ
 
 - type: loadoutGroup
   id: PassengerFace
@@ -896,7 +895,7 @@
   - CuratorJumpskirtGoob
   - CuratorJumpsuitGoob
   - LibrarianJumpskirtGoob
-  - LibrarianJumpsuitGoob\
+  - LibrarianJumpsuitGoob
   # WL-change-start: wardrobe refresh
   - ClassicWhiteShirtTanPants
   - ClassicWhiteShirtRedPants
@@ -2123,7 +2122,6 @@
   id: QuartermasterJumpsuit
   name: loadout-group-quartermaster-jumpsuit
   loadouts:
-  - QMSummerShirt
   - QuartermasterMJ
   - QuartermasterJumpsuit
   - QuartermasterJumpskirt
@@ -2131,6 +2129,7 @@
   - QuartermasterTurtleneckSkirt
   - QuartermasterFormalSuit
   - QuartermasterFormalDress
+  - QMSummerShirt # Wormix-Edit
 
 - type: loadoutGroup
   id: QuartermasterNeck
@@ -2412,13 +2411,13 @@
   id: ChiefEngineerJumpsuit
   name: loadout-group-chief-engineer-jumpsuit
   loadouts:
-  - CESummerShirt
   - ChiefEngineerJumpsuit
   - ChiefEngineerJumpskirt
   - ChiefEngineerTurtleneck
   - ChiefEngineerTurtleneckSkirt
   - ChiefEngineerParadeUniform #WL Workers Lyvsi engi resprite
   - ChiefEngineerParadeUniformJumpskirt #WL Workers Lyvsi engi resprite
+  - CESummerShirt # Wormix-Edit
 
   # WL-change-start: wardrobe refresh
   - ClassicBlackShirtBlackPants
@@ -2651,12 +2650,12 @@
   id: StationEngineerJumpsuit
   name: loadout-group-station-engineer-jumpsuit
   loadouts:
-  - StationEngineerJumpsuitCasual
   - StationEngineerJumpsuit
   - StationEngineerJumpskirt
   - StationEngineerHazardsuit
   # - SeniorEngineerJumpsuit # WL-Changes: Deseniorization
   # - SeniorEngineerJumpskirt # WL-Changes: Deseniorization
+  - StationEngineerJumpsuitCasual # Wormix-Edit
 # WL-Change-start
   - JumpsuitColorWhite
   - JumpskirtColorWhite
@@ -3038,7 +3037,6 @@
   id: ResearchDirectorJumpsuit
   name: loadout-group-research-director-jumpsuit
   loadouts:
-  - RDSummerShirt
   - ResearchDirectorJumpskirtAlt
   - ResearchDirectorJumpsuitAlt
   - ResearchDirectorMJ
@@ -3048,6 +3046,7 @@
   - ResearchDirectorJumpsuitClassical
   - ResearchDirectorJumpskirtClassical
   # Corvax-Loadouts-End
+  - RDSummerShirt # Wormix-Edit
 
   # WL-change-start: wardrobe refresh
   - ClassicBlackShirtBlackPants
@@ -3473,7 +3472,6 @@
   id: HeadofSecurityJumpsuit
   name: loadout-group-head-of-security-jumpsuit
   loadouts:
-  - HoSSummerShirt
   - HeadofSecurityJumpsuit
   - HeadofSecurityJumpskirt
   - HeadofSecurityTurtleneck
@@ -3488,6 +3486,7 @@
   - JumpsuitHosParade
   - JumpskirtHosParade
   # WL-Loadouts-End
+  - HoSSummerShirt # Wormix-Edit
 
   #WL-changes-start
 - type: loadoutGroup

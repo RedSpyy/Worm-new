@@ -3,53 +3,61 @@
   id: BlackMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorBlack
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: BlackMJAlt
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorBlackAlt
-
-# service jumpsuit - putting it here because frontier's only service jumpsuits are hydroponics and general lmao # goob change btw
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: BlueMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorBlue
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: BrownMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorBrown
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: ContractorJumpsuit
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryContractor
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: ContractorJumpsuitTac
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryContractorTac
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: DarkBlueMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorDarkBlue
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: DarkGreenMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorDarkGreen
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: GreenMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorGreen
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: GreyMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorGrey
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: JumpsuitRecruit
@@ -58,33 +66,37 @@
     proto: Noob
   equipment:
     jumpsuit: ClothingUniformJumpsuitRecruitNT
-
-#colored military jumpsuits
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: LightBrownMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorLightBrown
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: MaroonMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorMaroon
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: OrangeMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorOrange
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: PinkMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorPink
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: PurpleMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorPurple
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: QuarterzipJumpsuit
@@ -93,25 +105,28 @@
     proto: SophisticatedTider
   equipment:
     jumpsuit: ClothingUniformJumpsuitPassengerQuarterzip
-
-# Overalls
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: RedMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorRed
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: ServiceMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryService
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: TealMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorTeal
+  groupBy: "MilitaryJumpsuit"
 
 - type: loadout
   id: YellowMJ
   equipment:
     jumpsuit: ClothingUniformJumpsuitMilitaryColorYellow
+  groupBy: "MilitaryJumpsuit"

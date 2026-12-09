@@ -11,17 +11,6 @@
 
 
 
-#Верхняя одежда
-- type: loadout
-  id: HoPLongcoat
-  equipment:
-    outerClothing: ClothingOuterCoatHoPLong
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: MasterHoP
-
-
-
 # Шея
 - type: loadout # Goobstation - Ensembles
   id: HeadOfPersonnelEnsemble
