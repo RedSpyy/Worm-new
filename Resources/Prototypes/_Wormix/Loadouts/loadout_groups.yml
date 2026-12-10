@@ -27,6 +27,7 @@
   maxLimit: 1
   loadouts:
   - CaptainGloves
+  - CaptainGlovesWhite
 
 
 - type: loadoutGroup
@@ -35,8 +36,21 @@
   minLimit: 1
   maxLimit: 1
   loadouts:
-  - CaptainLeatherShoes
-  - CaptainHeels
+  - BootsLaceup
+  - ElegantBlackShoes
+  - LeatherShoes
+  - ElegantBrownShoes
+  - WhiteShoes
+  - JackBoots
+
+- type: loadoutGroup
+  id: CaptainGlasses
+  name: loadout-group-captain-glasses
+  minLimit: 0
+  loadouts:
+  - HeadOfPersonnelGlassesCommand
+  - HeadOfPersonnelHudCommand
+  - HeadOfPersonnelSunglasses
 
 
 - type: loadoutGroup

@@ -1,11 +1,13 @@
 # Головной убор
-- type: loadout # Goobstation - Ensembles
-  id: CaptainCapcapSenior
+- type: loadout
+  id: CaptainCapWhite
   equipment:
-    head: ClothingHeadHatCapcapSenior
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: GrandMasterCap
+    head: ClothingHeadHatCapcapWhite
+
+- type: loadout
+  id: CaptainBeretWhite
+  equipment:
+    head: ClothingHeadHatBeretCaptainWhite
 
 
 
@@ -29,6 +31,13 @@
       role: JobCaptain
       time: 360000 #100 hrs
 
+- type: loadout
+  id: CaptainCloakRoyal
+  equipment:
+    neck: ClothingNeckCloakRoyalCaptain
+
+
+
 # Комбинезон
 - type: loadout # goob
   id: CaptainJumpsuitMilitary
@@ -39,6 +48,16 @@
   id: CaptainSummerShirt
   equipment:
     jumpsuit: ClothingUniformJumpsuitCaptainSummer
+
+- type: loadout
+  id: CaptainJumpsuitWhite
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitWhiteCaptain
+
+- type: loadout
+  id: CaptainJumpskirtWhite
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtWhiteCaptain
 
 
 
@@ -56,15 +75,7 @@
   equipment:
     gloves: ClothingHandsGlovesCaptain
 
-
-
-# Обувь
 - type: loadout
-  id: CaptainHeels
+  id: CaptainGlovesWhite
   equipment:
-    shoes: ClothingShoesHighheelBoots
-
-- type: loadout
-  id: CaptainLeatherShoes
-  equipment:
-    shoes: ClothingShoesLeather
+    gloves: ClothingHandsGlovesCaptainWhite

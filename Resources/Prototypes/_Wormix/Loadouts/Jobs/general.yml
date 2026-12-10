@@ -1,0 +1,26 @@
+# Обувь
+- type: loadout
+  id: HighheelBoots
+  equipment:
+    shoes: ClothingShoesHighheelBoots
+
+- type: loadout
+  id: LeatherShoes
+  equipment:
+    shoes: ClothingShoesLeather
+
+- type: loadout
+  id: BootsLaceup
+  equipment:
+    shoes: ClothingShoesBootsLaceup
+
+- type: loadout
+  id: ElegantBlackShoes
+  equipment:
+    shoes: ClothingShoesElegantBlackShoes
+
+- type: loadout
+  id: ElegantBrownShoes
+  equipment:
+    shoes: ClothingShoesElegantBrownShoes
+

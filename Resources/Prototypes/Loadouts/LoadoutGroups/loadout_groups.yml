@@ -205,18 +205,20 @@
   name: loadout-group-captain-head
   minLimit: 0
   loadouts:
-  - CaptainCapcapSenior
   - CaptainHead
   - CaptainCap
   # Corvax-Loadouts-Start
   - CaptainBeret
   - CaptainBicorn
-  - CaptainHat
     # Corvax-Loadouts-End
 #WL-changes-start
   - ClothingHeadCaptainHat
   - ClothingHeadHatBeretCaptain
 #WL-changes-end
+  # Wormix-Edit-start
+  - CaptainCapWhite
+  - CaptainBeretWhite
+  # Wormix-Edit-end
 
 - type: loadoutGroup
   id: CaptainJumpsuit
@@ -231,7 +233,11 @@
   - CaptainJumpskirtTurtleneck
   - CaptainJumpsuitRoyal
   # Corvax-Loadouts-End
-  - CaptainSummerShirt # Wormix-Edit
+  # Wormix-Edit-start
+  - CaptainSummerShirt
+  - CaptainJumpsuitWhite
+  - CaptainJumpskirtWhite
+  # Wormix-Edit-end
 
 - type: loadoutGroup
   id: CaptainNeck
@@ -243,6 +249,7 @@
   - CaptainCloak
   - CaptainCloakFormal
   - CaptainMantle
+  - CaptainCloakRoyal
 
 - type: loadoutGroup
   id: CaptainBackpack
@@ -257,7 +264,6 @@
   id: CaptainOuterClothing
   name: loadout-group-captain-outerclothing
   loadouts:
-  - CaptainWintercoatGoob
   - CaptainOuterClothing
   - CaptainCoat # Corvax-Loadouts
   - CaptainWintercoat
@@ -265,6 +271,7 @@
   - ClothingOuterCoatCaptainTrench
   - ClothingOuterCoatCaptain
 #wl-Changes-end
+  - CaptainWintercoatGoob # Wormix-Edit
 
 #- type: loadoutGroup
 #  id: CaptainJobTrinkets
