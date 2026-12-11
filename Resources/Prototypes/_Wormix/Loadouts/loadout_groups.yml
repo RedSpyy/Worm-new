@@ -20,6 +20,8 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Ported from Goobstation fork: loadout groups
 
+
+# Капитан
 - type: loadoutGroup
   id: CaptainGloves
   name: loadout-group-captain-gloves
@@ -28,7 +30,6 @@
   loadouts:
   - CaptainGloves
   - CaptainGlovesWhite
-
 
 - type: loadoutGroup
   id: CaptainShoes
@@ -53,6 +54,29 @@
   - HeadOfPersonnelSunglasses
 
 
+
+# Глава персонала
+- type: loadoutGroup
+  id: HoPGloves
+  name: loadout-group-hop-gloves
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+  - HoPGloves
+
+- type: loadoutGroup
+  id: HoPShoes
+  name: loadout-group-hop-shoes
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - BrownShoes
+  - LeatherShoes
+  - BootsLaceup
+
+
+
+# ГСБ
 - type: loadoutGroup
   id: HeadofSecurityShoes
   name: loadout-group-hos-shoes
@@ -60,14 +84,20 @@
   - SecurityWinterBootsGoob
   - AdvancedJackBoots
 
-- type: loadoutGroup
-  id: HoPGloves
-  name: loadout-group-hop-gloves
-  minLimit: 1
-  maxLimit: 1
-  loadouts:
-  - HoPGloves
 
+
+# Офицер СБ
+- type: loadoutGroup
+  id: SecurityNeck
+  name: loadout-group-security-neck
+  minLimit: 0
+  loadouts:
+  - ClothingNeckCWPSec
+  - ClothingNeckMantleVeteranSecurity
+
+
+
+# Утилизатор
 - type: loadoutGroup
   id: SalvageSpecialistJumpsuit
   name: loadout-group-salvage-specialist-jumpsuit
@@ -87,10 +117,4 @@
   loadouts:
   - MinerCloak
 
-- type: loadoutGroup
-  id: SecurityNeck
-  name: loadout-group-security-neck
-  minLimit: 0
-  loadouts:
-  - ClothingNeckCWPSec
-  - ClothingNeckMantleVeteranSecurity
+

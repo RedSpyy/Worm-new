@@ -40,13 +40,14 @@
   - HoPBackpack
   - HoPOuterClothing
   - HoPGloves # Wormix: ported from Goobstation
+  - HoPShoes # Wormix-Edit
   - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - WLHoPGlasses # WL-Changes: Glasses add
-    # Wormix-Edit
+  # Wormix-Edit
   - Undershirt
   - Underwear
   - Socks

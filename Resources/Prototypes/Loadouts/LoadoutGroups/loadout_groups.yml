@@ -342,6 +342,7 @@
   minLimit: 0
   loadouts:
   - HoPWintercoat
+  - HoPCoat
 
 #- type: loadoutGroup
 #  id: HoPJobTrinkets
