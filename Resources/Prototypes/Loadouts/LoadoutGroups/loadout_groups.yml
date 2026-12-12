@@ -3472,7 +3472,6 @@
   name: loadout-group-head-of-security-head
   minLimit: 0
   loadouts:
-  - HeadofSecuritySpecialBeret
   - HeadofSecurityHead
   - HeadofSecurityBeret
 
@@ -3494,7 +3493,11 @@
   - JumpsuitHosParade
   - JumpskirtHosParade
   # WL-Loadouts-End
-  - HoSSummerShirt # Wormix-Edit
+  # Wormix-Edit-start
+  - HoSSummerShirt
+  - JumpsuitHoSGrey
+  - JumpsuitHoSBlue
+  # Wormix-Edit-end
 
   #WL-changes-start
 - type: loadoutGroup
@@ -3522,8 +3525,11 @@
   id: HeadofSecurityOuterClothing
   name: loadout-group-head-of-security-outerclothing
   loadouts:
-  - HeadofSecurityGreatCoat
+  # Wormix-Edit-start
+  - ArmorVestSec
+  - ArmorVest
   - HeadofSecurityVestWeb
+  # Wormix-Edit-end
   - HeadofSecurityCoat
   - HeadofSecurityGreatcoat # Corvax-Loadouts
   - HeadofSecurityWinterCoat

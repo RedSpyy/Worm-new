@@ -81,9 +81,12 @@
   id: HeadofSecurityShoes
   name: loadout-group-hos-shoes
   loadouts:
-  - SecurityWinterBootsGoob
+  - JackSecBoots # Corvax
+  - JackBoots
+  - JackBootsToeless
   - AdvancedJackBoots
-
+  - SecurityWinterBoots
+  - SecurityWinterBootsGoob
 
 
 # Офицер СБ
