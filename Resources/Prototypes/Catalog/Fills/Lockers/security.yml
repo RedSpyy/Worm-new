@@ -192,6 +192,7 @@
     children:
     - id: ClothingEyesGlassesNoir
     - id: ClothingHeadHatDetGadget
+    - id: ADTClothingHeadHatDetGadgetv2 # Wormix-Edit
     - id: ClothingNeckTieDet
     - id: ClothingOuterVestDetective
     - id: ClothingOuterCoatDetectiveLoadout

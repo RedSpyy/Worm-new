@@ -9,6 +9,12 @@
   equipment:
     head: ClothingHeadHatUSSPInvestigator
 
+- type: loadout
+  id: DetectiveFedoraBrownOld
+  equipment:
+    head: ADTClothingHeadOldFedora
+
+
 
 # Пояс
 - type: loadout
@@ -35,6 +41,14 @@
   id: BrownHolsterBelt
   equipment:
     belt: ClothingBeltBrownHolster
+
+
+
+# Обувь
+- type: loadout
+  id: DetectiveJackBoots
+  equipment:
+    shoes: ADTClothingShoesOldDetectiveBoots
 
 
 
