@@ -9,6 +9,14 @@
 
 
 
+# Маска
+- type: loadout
+  id: GasSwat
+  equipment:
+    mask: ClothingMaskGasSwat
+
+
+
 # Комбинезон
 - type: loadout
   id: HoSSummerShirt

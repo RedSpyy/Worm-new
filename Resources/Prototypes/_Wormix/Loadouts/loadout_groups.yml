@@ -78,6 +78,13 @@
 
 # ГСБ
 - type: loadoutGroup
+  id: HeadOfSecurityMask
+  name: loadout-group-hos-mask
+  minLimit: 0
+  loadouts:
+    - GasSwat
+
+- type: loadoutGroup
   id: HeadofSecurityShoes
   name: loadout-group-hos-shoes
   loadouts:
