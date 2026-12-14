@@ -115,7 +115,7 @@
   loadouts:
   - SecurityBeltEmpty
   - SecurityWebbingEmpty
-  #- TacticalHolsterEmpty
+  - TacticalHolster
 
 - type: loadoutGroup
   id: SecurityExtraHolster
@@ -150,7 +150,7 @@
   - BrownShoulderHolster
   - BlackShoulderHolster
   - SecurityBeltEmpty
-  #- TacticalHolster
+  - TacticalHolster
   - BrownHolsterBelt
   - BlackHolsterBelt
   - HolsterDSSBelt

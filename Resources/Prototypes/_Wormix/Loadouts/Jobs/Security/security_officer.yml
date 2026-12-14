@@ -50,6 +50,11 @@
   equipment:
     belt: ClothingBeltSecurityWebbing
 
+- type: loadout
+  id: TacticalHolster
+  equipment:
+    belt: ClothingBeltPistolHolster
+
 
 
 # Обувь
