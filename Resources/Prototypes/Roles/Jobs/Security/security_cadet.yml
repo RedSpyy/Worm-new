@@ -41,17 +41,11 @@
 - type: startingGear
   id: SecurityCadetGear
   equipment:
-    shoes: ClothingShoesBootsJackSec # Corvax-Resprite-MRP
-    outerClothing: ClothingOuterArmorBasic
     id: SecurityCadetPDA
     ears: ClothingHeadsetSecurity
-    belt: ClothingBeltSecurityFilled
-    pocket1: WeaponPistolMk58
-    pocket2: BookSpaceLaw # Corvax-HyperLink
   storage:
     back:
-    - Flash
-    - MagazinePistol
+    - BookSpaceLaw # Wormix-Edit
 
 - type: chameleonOutfit
   id: SecurityCadetChameleonOutfit

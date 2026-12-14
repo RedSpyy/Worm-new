@@ -25,19 +25,6 @@
 
 # Комбинезон
 - type: loadout
-  id: SecurityMJ
-  equipment:
-    jumpsuit: ClothingUniformJumpsuitMilitarySecurity
-
-- type: loadout
-  id: SecurityMJSenior
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: SeniorOfficer
-  equipment:
-    jumpsuit: ClothingUniformJumpsuitMilitarySecuritySeniorOfficer
-
-- type: loadout
   id: VeteranOfficerBlackJumpsuit
   effects:
   - !type:GroupLoadoutEffect
@@ -45,34 +32,71 @@
   equipment:
     jumpsuit: ClothingUniformJumpsuitVeteranSecurity
 
-
-
-# Верхняя одежда
 - type: loadout
-  id: VeteranOfficerArmor
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: VeteranOfficer
+  id: JumpsuitSecBlue
   equipment:
-    outerClothing: ClothingOuterArmorVeteranSecurity
+    jumpsuit: ClothingUniformJumpsuitSecBlue
 
+
+
+# Пояса
 - type: loadout
-  id: WinterCoatSeniorSecArmored
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: SeniorOfficer
+  id: SecurityBeltEmpty
   equipment:
-    outerClothing: ClothingOuterWinterSeniorSecArmored
+    belt: ClothingBeltSecurity
 
 - type: loadout
-  id: SecurityOfficerWintercoatGoob
+  id: SecurityWebbingEmpty
   equipment:
-    outerClothing: ClothingOuterWinterSecArmored # Goobstation
+    belt: ClothingBeltSecurityWebbing
 
 
 
 # Обувь
 - type: loadout
-  id: SecurityWinterBootsGoob
+  id: BootsCowboyBlack
   equipment:
-    shoes: ClothingShoesWinterCombatBoots # Goobstation
+    shoes: ClothingShoesBootsCowboyBlackFilled
+
+
+
+# Дополнительная кобура
+- type: loadout
+  id: HolsterDSS
+  equipment:
+    pocket1: ClothingBeltHolsterDSS
+
+- type: loadout
+  id: BlackHolster
+  equipment:
+    pocket1: ClothingBeltBlackHolster
+
+- type: loadout
+  id: BrownHolster
+  equipment:
+    pocket1: ClothingBeltBrownHolster
+
+
+
+# Личное оружие
+- type: loadout
+  id: SecurityWeaponMk58
+  dummyEntity: WeaponPistolMk58
+  storage:
+    back:
+    - WeaponPistolMk58
+    - MagazinePistol
+
+
+
+# Наполнение поясов
+- type: loadout
+  id: SecurityBeltFillStandard
+  dummyEntity: ClothingBeltSecurityFilled
+  storage:
+    belt:
+    - Stunbaton
+    - Handcuffs
+    - Tourniquet
+    - RadioHandheldSecurity
+    - Flash

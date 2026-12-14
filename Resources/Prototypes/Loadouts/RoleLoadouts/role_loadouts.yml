@@ -683,11 +683,16 @@
   - HeadofSecurityNeck
   - HeadofSecurityJumpsuit
   - SecurityBackpack
-  - SecurityBelt
+  # Wormix-Edit-start
+  - SecurityBeltEmpty
+  - SecurityBeltFill
+  # Wormix-Edit-end
   - HeadofSecurityOuterClothing
   - HeadofSecurityShoes # Wormix: ported from Goobstation
+  - SecurityExtraHolster # Wormix-Edit
   - AssistiveItems
   - SurvivalSecurity
+  - SecurityWeapon # Wormix-Edit
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - HOSBadges # WL-Changes
@@ -710,13 +715,19 @@
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - WardenHead
+  - SecurityEyes # Wormix-Edit
   - WardenJumpsuit
   - SecurityBackpack
-  - SecurityBelt
+  # Wormix-Edit-start
+  - SecurityBeltEmpty
+  - SecurityBeltFill
+  # Wormix-Edit-end
   - WardenOuterClothing
   - SecurityShoes
+  - SecurityExtraHolster # Wormix-Edit
   - AssistiveItems
   - SurvivalSecurity
+  - SecurityWeapon # Wormix-Edit
   - Trinkets
   - Undershirt
   - WLNeck # WL-Changes: Neck add
@@ -741,15 +752,21 @@
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - SecurityHead
+  - SecurityEyes # Wormix-Edit
   - SecurityNeck # Wormix: ported from Goobstation
   - SecurityJumpsuit
   - SecurityBackpack
   - SecurityOuterClothing
   - SecurityShoes
   - SecurityPDA
-  - SecurityBelt
+  # Wormix-Edit-start
+  - SecurityBeltEmpty
+  - SecurityBeltFill
+  - SecurityExtraHolster
+  # Wormix-Edit-end
   - AssistiveItems
   - SurvivalSecurity
+  - SecurityWeapon # Wormix-Edit
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - OfficerBadges # WL-Changes
@@ -771,12 +788,18 @@
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - DetectiveHead
+  - SecurityEyes # Wormix-Edit
   - DetectiveJumpsuit # WL-change: use the security uniform group
   - SecurityBackpack
   - DetectiveOuterClothing
-  - SecurityShoes
+  - DetectiveShoes # Wormix-Edit
+  # Wormix-Edit-start
+  - DetectiveBelt
+  - SecurityExtraHolster
+  # Wormix-Edit-end
   - AssistiveItems
   - SurvivalSecurity
+  - DetectiveWeapon # Wormix-Edit
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - DetectiveBadges # WL-Changes
@@ -800,8 +823,16 @@
   - FormInventory # WL-Changes: Form inventory loadout
   - SecurityCadetJumpsuit
   - SecurityBackpack
+  # Wormix-Edit-start
+  - SecurityBeltEmpty
+  - SecurityBeltFill
+  - SecurityOuterClothing
+  - SecurityShoes
+  - SecurityExtraHolster
+  # Wormix-Edit-end
   - AssistiveItems
   - SurvivalSecurity
+  - SecurityWeapon # Wormix-Edit
   - Trinkets
   #- SecurityCadetJobTrinkets
   - WLNeck # WL-Changes: Neck add

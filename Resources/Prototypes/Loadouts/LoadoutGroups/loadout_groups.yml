@@ -3564,9 +3564,9 @@
   id: WardenOuterClothing
   name: loadout-group-warden-outerclothing
   loadouts:
-  - WardenCoatBlue
   - WardenCoat
   - WardenArmoredWinterCoat
+  - WardenCoatBlue # Wormix-Edit
 
 - type: loadoutGroup
   id: WardenJobTrinkets
@@ -3580,8 +3580,8 @@
   name: loadout-group-security-head
   minLimit: 0
   loadouts:
-  - SideCap
   - SecurityHelmet
+  - SideCap # Wormix-Edit
   - SecurityBeret
   - SecurityHat
   - TrooperHat
@@ -3592,7 +3592,6 @@
   id: SecurityJumpsuit
   name: loadout-group-security-jumpsuit
   loadouts:
-  - VeteranOfficerBlackJumpsuit
   # WL-change-start: wardrobe refresh
   - ClassicBlackShirtBlackPants
   - ClassicBlackShirtDarkPants
@@ -3620,6 +3619,8 @@
   # WL-Changes-start: grouped classic security suits
   # WL-Changes-end
   # Wl-change-end
+  - VeteranOfficerBlackJumpsuit # Wormix-Edit
+  - JumpsuitSecBlue # Wormix-Edit
 
 - type: loadoutGroup
   id: SecurityBackpack
@@ -3641,9 +3642,6 @@
   id: SecurityOuterClothing
   name: loadout-group-security-outerclothing
   loadouts:
-  - SecurityOfficerWintercoatGoob
-  - VeteranOfficerArmor
-  - WinterCoatSeniorSecArmored
   - ArmorVestSec # Corvax
   - ArmorVest
   # - ArmorVestSlim # WL-Changes-RemovingSlimArmorFromSec
@@ -3654,10 +3652,10 @@
   id: SecurityShoes
   name: loadout-group-security-shoes
   loadouts:
-  - SecurityWinterBootsGoob
   - JackSecBoots # Corvax
   - JackBoots
   - JackBootsToeless # WL-Changes
+  - CombatBoots # Wormix-Edit
   - SecurityWinterBoots
 
 - type: loadoutGroup
@@ -3681,6 +3679,12 @@
   loadouts:
   - DetectiveFedora
   - DetectiveFedoraGrey
+  # Wormix-Edit-start
+  - DetectiveFedoraWhite
+  - HatUSSPInvestigator
+  - SecurityBeret
+  - SecurityBeretDSS
+  # Wormix-Edit-end
 
 - type: loadoutGroup
   id: DetectiveJumpsuit
@@ -3734,12 +3738,22 @@
   - JumpskirtTurtleneckBlackSleeveless
   - JumpsuitTurtleneckBlackSleeveless
   # Wl-change-end
+  # Wormix-Edit-start
+  - JumpsuitSecBlue
+  - ClothingUniformJumpskirtDetective
+  - ClothingUniformJumpskirtDetectiveGrey
+  # Wormix-Edit-end
 
 - type: loadoutGroup
   id: DetectiveOuterClothing
   name: loadout-group-detective-outerclothing
   loadouts:
   - DetectiveArmorVest
+  # Wormix-Edit-start
+  - ArmorVestSec
+  - ArmorVest
+  - ArmorVestSlim
+  # Wormix-Edit-end
   - DetectiveCoat
   - DetectiveCoatGrey
   - ClothingOuterCoatDetectiveDark # WL-Changes

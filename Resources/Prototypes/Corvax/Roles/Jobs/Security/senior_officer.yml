@@ -48,15 +48,8 @@
 - type: startingGear
   id: SeniorOfficerGear
   equipment:
-    shoes: ClothingShoesBootsCombatFilled
-    eyes: ClothingEyesGlassesSecurity
     id: SeniorOfficerPDA
     ears: ClothingHeadsetSecurity
-    pocket1: WeaponPistolMk58
-  storage:
-    back:
-    - Flash
-    - MagazinePistol
 
 - type: chameleonOutfit
   id: SeniorOfficerChameleonOutfit

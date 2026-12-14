@@ -10,7 +10,4 @@
 - type: loadout
   id: WardenCoatBlue
   equipment:
-    outerClothing: ClothingOuterCoatWardenBlue
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: SeniorWarden
+    outerClothing: ClothingOuterCoatWardenAlt

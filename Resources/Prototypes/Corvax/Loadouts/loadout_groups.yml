@@ -275,9 +275,8 @@
   id: PilotOuterClothing
   name: loadout-group-pilot-outerclothing
   loadouts:
-  - SecurityOfficerWintercoatGoob
-  - WinterCoatSeniorSecArmored
   - OuterWinterPilot
+  - SecurityOfficerWintercoat # Wormix-Edit
   - BomberPilot # WL-Changes: Pilot drip
 
 - type: loadoutGroup
@@ -341,7 +340,6 @@
   id: BrigmedicOuterClothing
   name: loadout-group-brigmedic-clothing
   loadouts:
-  - SecurityOfficerWintercoatGoob
   - BrigmedicCoatLab
   - BrigmedicVest
   - BrigmedicCoatAMG
@@ -424,6 +422,8 @@
   - JackSecBoots # Corvax
   - JackBoots
   - JackBootsToeless # WL-Changes
+  - CombatBoots # Wormix-Edit
+  - BootsCowboyBlack # Wormix-Edit
   - SecurityWinterBoots
 
 # Medical

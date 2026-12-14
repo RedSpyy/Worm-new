@@ -45,7 +45,7 @@
   - JackBoots
 
 - type: loadoutGroup
-  id: CaptainGlasses
+  id: CaptainGlasses #WLHoPGlasses для капитана
   name: loadout-group-captain-glasses
   minLimit: 0
   loadouts:
@@ -84,9 +84,10 @@
   - JackSecBoots # Corvax
   - JackBoots
   - JackBootsToeless
+  - CombatBoots
+  - BootsCowboyBlack
   - AdvancedJackBoots
   - SecurityWinterBoots
-  - SecurityWinterBootsGoob
 
 
 # Офицер СБ
@@ -98,7 +99,81 @@
   - ClothingNeckCWPSec
   - ClothingNeckMantleVeteranSecurity
 
+- type: loadoutGroup
+  id: SecurityEyes #WLHOSGlasses, но для сб в целом
+  name: loadout-group-security-eyes
+  minLimit: 0
+  loadouts:
+  - HeadofSecurityGlassesSecurity
+  - HeadofSecurityHudSecurity
+  - HeadofSecurityEyepatchHudSecurity
+  - HeadofSecuritySunglasses
 
+- type: loadoutGroup
+  id: SecurityBeltEmpty
+  name: loadout-group-security-belt
+  loadouts:
+  - SecurityBeltEmpty
+  - SecurityWebbingEmpty
+  #- TacticalHolsterEmpty
+
+- type: loadoutGroup
+  id: SecurityExtraHolster
+  name: loadout-group-security-extra-holster
+  minLimit: 0
+  loadouts:
+  - HolsterDSS
+  - BlackHolster
+  - BrownHolster
+
+- type: loadoutGroup
+  id: SecurityWeapon
+  name: loadout-group-security-weapon
+  hidden: true
+  loadouts:
+  - SecurityWeaponMk58
+
+# Наполнение пояса
+- type: loadoutGroup
+  id: SecurityBeltFill
+  name: loadout-group-security-belt-fill
+  hidden: true
+  loadouts:
+  - SecurityBeltFillStandard
+
+
+# Детектив
+- type: loadoutGroup
+  id: DetectiveBelt
+  name: loadout-group-detective-belt
+  loadouts:
+  - BrownShoulderHolster
+  - BlackShoulderHolster
+  - SecurityBeltEmpty
+  #- TacticalHolster
+  - BrownHolsterBelt
+  - BlackHolsterBelt
+  - HolsterDSSBelt
+
+- type: loadoutGroup
+  id: DetectiveShoes
+  name: loadout-group-detective-shoes
+  loadouts:
+    - BootsLaceup
+    - LeatherShoes
+    - BrownShoes
+    #- DetectiveJackBoots
+    - JackBoots
+    - SecurityWinterBoots
+
+- type: loadoutGroup
+  id: DetectiveWeapon
+  name: loadout-group-detective-weapon
+  loadouts:
+    - DetectiveWeaponInspector
+    - SecurityWeaponMk58
+    #- SecurityWeaponDeckard
+    #- DetectiveWeaponEnergyMagnum
 
 # Утилизатор
 - type: loadoutGroup

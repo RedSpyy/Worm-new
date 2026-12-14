@@ -65,12 +65,7 @@
     # eyes: ClothingEyesGlassesSecurity # WL-Changes: head of security eyes loadout
     id: HoSPDA
     ears: ClothingHeadsetAltSecurity
-    pocket1: WeaponPistolMk58
     pocket2: CardCapsSpare # WL-code-safe
-  storage:
-    back:
-    - Flash
-    - MagazinePistol
 
 - type: chameleonOutfit
   id: HeadOfSecurityChameleonOutfit
