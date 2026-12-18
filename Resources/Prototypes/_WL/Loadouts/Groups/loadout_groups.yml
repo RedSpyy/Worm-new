@@ -116,6 +116,30 @@
   - FacescarfBlack
   - FacescarfWhite
   - FacescarfBlue
+  # Wormix-Edit-start
+  - ScarfLongRed
+  - ScarfLongBlue
+  - ScarfLongGreen
+  - ScarfLongBlack
+  - ScarfLongWhite
+  - ScarfLongOrange
+  - ScarfLongYellow
+  - ScarfLongPurple
+  - ScarfLongPink
+  - BtTieRed
+  - BtTieBlue
+  - BtTieGreen
+  - BtTieGray
+  - BtTieYellow
+  - BtTieLightBlue
+  - BtTieOrange
+  - BtTiePurple
+  - BtTiePink
+  - BtTieBlack
+  - BtTieWhite
+  - BtTieFriendship
+  - BtTieLong
+  # Wormix-Edit-end
 
 - type: loadoutGroup
   id: PhotoGroup

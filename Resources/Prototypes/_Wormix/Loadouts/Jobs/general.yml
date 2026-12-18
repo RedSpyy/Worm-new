@@ -1,3 +1,139 @@
+# Шея
+- type: loadout
+  id: ScarfLongRed
+  groupBy: "ScarfsLong"
+  equipment:
+    neck: ADTClothingNeckScarfLongRed
+
+- type: loadout
+  id: ScarfLongBlue
+  groupBy: "ScarfsLong"
+  equipment:
+    neck: ADTClothingNeckScarfLongBlue
+
+- type: loadout
+  id: ScarfLongGreen
+  groupBy: "ScarfsLong"
+  equipment:
+    neck: ADTClothingNeckScarfLongGreen
+
+- type: loadout
+  id: ScarfLongBlack
+  groupBy: "ScarfsLong"
+  equipment:
+    neck: ADTClothingNeckScarfLongBlack
+
+- type: loadout
+  id: ScarfLongWhite
+  groupBy: "ScarfsLong"
+  equipment:
+    neck: ADTClothingNeckScarfLongWhite
+
+- type: loadout
+  id: ScarfLongOrange
+  groupBy: "ScarfsLong"
+  equipment:
+    neck: ADTClothingNeckScarfLongOrange
+
+- type: loadout
+  id: ScarfLongYellow
+  groupBy: "ScarfsLong"
+  equipment:
+    neck: ADTClothingNeckScarfLongYellow
+
+- type: loadout
+  id: ScarfLongPurple
+  groupBy: "ScarfsLong"
+  equipment:
+    neck: ADTClothingNeckScarfLongPurple
+
+- type: loadout
+  id: ScarfLongPink
+  groupBy: "ScarfsLong"
+  equipment:
+    neck: ADTClothingNeckScarfLongPink
+
+
+- type: loadout
+  id: BtTieRed
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieRed
+
+- type: loadout
+  id: BtTieBlue
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieBlue
+
+- type: loadout
+  id: BtTieGreen
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieGreen
+
+- type: loadout
+  id: BtTieGray
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieGray
+
+- type: loadout
+  id: BtTieYellow
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieYellow
+
+- type: loadout
+  id: BtTieLightBlue
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieLightBlue
+
+- type: loadout
+  id: BtTieOrange
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieOrange
+
+- type: loadout
+  id: BtTiePurple
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTiePurple
+
+- type: loadout
+  id: BtTiePink
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTiePink
+
+- type: loadout
+  id: BtTieBlack
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieBlack
+
+- type: loadout
+  id: BtTieWhite
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieWhite
+
+- type: loadout
+  id: BtTieFriendship
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieFriendship
+
+- type: loadout
+  id: BtTieLong
+  groupBy: "BtTies"
+  equipment:
+    neck: ClothingNeckBtTieLong
+
+
+
 # Обувь
 - type: loadout
   id: HighheelBoots
