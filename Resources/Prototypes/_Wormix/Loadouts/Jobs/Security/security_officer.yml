@@ -32,11 +32,6 @@
   equipment:
     jumpsuit: ClothingUniformJumpsuitVeteranSecurity
 
-- type: loadout
-  id: JumpsuitSecBlue
-  equipment:
-    jumpsuit: ClothingUniformJumpsuitSecBlue
-
 
 
 # Пояса

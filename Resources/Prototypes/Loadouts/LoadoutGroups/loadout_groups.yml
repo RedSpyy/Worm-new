@@ -2130,7 +2130,6 @@
   id: QuartermasterJumpsuit
   name: loadout-group-quartermaster-jumpsuit
   loadouts:
-  - QuartermasterMJ
   - QuartermasterJumpsuit
   - QuartermasterJumpskirt
   - QuartermasterTurtleneck
@@ -3045,9 +3044,6 @@
   id: ResearchDirectorJumpsuit
   name: loadout-group-research-director-jumpsuit
   loadouts:
-  - ResearchDirectorJumpskirtAlt
-  - ResearchDirectorJumpsuitAlt
-  - ResearchDirectorMJ
   - ResearchDirectorJumpsuit
   - ResearchDirectorJumpskirt
   # Corvax-Loadouts-Start
@@ -3140,7 +3136,6 @@
   name: loadout-group-scientist-jumpsuit
   loadouts:
   - ScientistFormal
-  - SeniorResearcherMJ
   - ScientistJumpsuit
   - ScientistJumpskirt
   - RoboticistJumpsuit
