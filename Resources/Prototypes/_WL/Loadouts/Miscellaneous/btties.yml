@@ -1,50 +1,60 @@
 # BtTies
 - type: loadout
   id: BtTieRed
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTieRed
 
 - type: loadout
   id: BtTieBlue
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTieBlue
 
 - type: loadout
   id: BtTieGreen
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTieGreen
 
 - type: loadout
   id: BtTieGray
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTieGray
 
 - type: loadout
   id: BtTieYellow
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTieYellow
 
 - type: loadout
   id: BtTieLightBlue
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTieLightBlue
 
 - type: loadout
   id: BtTieOrange
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTieOrange
 
 - type: loadout
   id: BtTiePurple
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTiePurple
 
 - type: loadout
   id: BtTiePink
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTiePink
 
 - type: loadout
   id: BtTieFriendship
+  groupBy: "BtTies" # Wormix-Edit
   equipment:
     neck: ClothingNeckBtTieFriendship

@@ -55,60 +55,6 @@
 
 
 - type: loadout
-  id: BtTieRed
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTieRed
-
-- type: loadout
-  id: BtTieBlue
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTieBlue
-
-- type: loadout
-  id: BtTieGreen
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTieGreen
-
-- type: loadout
-  id: BtTieGray
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTieGray
-
-- type: loadout
-  id: BtTieYellow
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTieYellow
-
-- type: loadout
-  id: BtTieLightBlue
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTieLightBlue
-
-- type: loadout
-  id: BtTieOrange
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTieOrange
-
-- type: loadout
-  id: BtTiePurple
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTiePurple
-
-- type: loadout
-  id: BtTiePink
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTiePink
-
-- type: loadout
   id: BtTieBlack
   groupBy: "BtTies"
   equipment:
@@ -119,12 +65,6 @@
   groupBy: "BtTies"
   equipment:
     neck: ClothingNeckBtTieWhite
-
-- type: loadout
-  id: BtTieFriendship
-  groupBy: "BtTies"
-  equipment:
-    neck: ClothingNeckBtTieFriendship
 
 - type: loadout
   id: BtTieLong
