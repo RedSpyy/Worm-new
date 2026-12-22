@@ -283,7 +283,7 @@
   name: оранжевая зимняя куртка
   description: Тяжёлая куртка из «синтетического» меха животных.
   sprite:
-    sprite: _CorvaxGoob/Clothing/OuterClothing/WinterCoats/coat.rsi 
+    sprite: _CorvaxGoob/Clothing/OuterClothing/WinterCoats/coat.rsi
     state: icon
   content:
   - ClothingOuterWinterColorOrange
@@ -372,174 +372,174 @@
 
 # Водолазки
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckAquamarine
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckAquamarine
   name: аквамариновая водолазка
   description: Слишком ярко!
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_aquamarine.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckAquamarine
+  - ClothingUniformJumpsuitTurtleneckAquamarine
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckWhite
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckWhite
   name: белая водолазка
   description: Тепло и уютно.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_white.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckWhite
+  - ClothingUniformJumpsuitTurtleneckWhite
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckAzure
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckAzure
   name: голубая водолазка
   description: Яркий оттенок синего.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_azure.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckAzure
+  - ClothingUniformJumpsuitTurtleneckAzure
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckYellow
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckYellow
   name: жёлтая водолазка
   description: Наполнена счастьем.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_yellow.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckYellow
+  - ClothingUniformJumpsuitTurtleneckYellow
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckGreen
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckGreen
   name: зелёная водолазка
   description: Дешёвый аналог водолазки Центрального Командования.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_green.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckGreen
+  - ClothingUniformJumpsuitTurtleneckGreen
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckBrown
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckBrown
   name: коричневая водолазка
   description: Знаешь ли ты, почему я ношу красное? Оно хорошо скрывает следы крови! И я вижу, что ты одета в коричневое...
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_brown.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckBrown
+  - ClothingUniformJumpsuitTurtleneckBrown
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckRed
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckRed
   name: красная водолазка
   description: Хорошо маскирует следы крови.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_red.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckRed
+  - ClothingUniformJumpsuitTurtleneckRed
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckOrange
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckOrange
   name: оранжевая водолазка
   description: Я не буду это комментировать.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_orange.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckOrange
+  - ClothingUniformJumpsuitTurtleneckOrange
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckPink
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckPink
   name: розовая водолазка
   description: И кто это будет носить?
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_pink.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckPink
+  - ClothingUniformJumpsuitTurtleneckPink
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckGrey
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckGrey
   name: серая водолазка
   description: Грей стиль?
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_grey.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckGrey 
+  - ClothingUniformJumpsuitTurtleneckGrey
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckBlue
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckBlue
   name: синяя водолазка
   description: Тёмный оттенок голубого.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_blue.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckBlue
+  - ClothingUniformJumpsuitTurtleneckBlue
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckPurple
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckPurple
   name: фиолетовая водолазка
   description: Почувствуй себя учёным РНД.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_purple.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckPurple
+  - ClothingUniformJumpsuitTurtleneckPurple
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckBlack
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckBlack
   name: чёрная водолазка
   description: Любимая одежда книжного червя.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_black.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckBlack
+  - ClothingUniformJumpsuitTurtleneckBlack
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckDarkBlue
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckDarkBlue
   name: тёмно-синяя водолазка
   description: Для тех, кто любит косить под капитана.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_darkblue.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckDarkBlue
+  - ClothingUniformJumpsuitTurtleneckDarkBlue
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckWhiteSleeveless
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckWhiteSleeveless
   name: белая водолазка
   description: Практичная и удобная водолазка белого цвета. На бирке можно заметить "Modeling Agency Dar-Vaxed".
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_whitesleeveless.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckWhiteSleeveless
+  - ClothingUniformJumpsuitTurtleneckWhiteSleeveless
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckWhiteBlackSleeveless
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckWhiteBlackSleeveless
   name: чёрно-белая водолазка
   description: Практичная и удобная водолазка чёрно-белого цвета. На бирке можно заметить "Modeling Agency Dar-Vaxed".
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_whiteblacksleeveless.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckWhiteBlackSleeveless
+  - ClothingUniformJumpsuitTurtleneckWhiteBlackSleeveless
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpsuitTurtleneckBlackSleeveless
+  id: ClothingSelectorClothingUniformJumpsuitTurtleneckBlackSleeveless
   name: чёрная водолазка
   description: Практичная и удобная водолазка чёрного цвета. На бирке можно заметить "Modeling Agency Dar-Vaxed".
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_blacksleeveless.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpsuitTurtleneckBlackSleeveless
+  - ClothingUniformJumpsuitTurtleneckBlackSleeveless
 
 - type: selectableSet
   id: ClothingSelectorClothingUniformJumpsuitTurtleneckSalat
@@ -565,164 +565,164 @@
 
 # Водолазки с юбкой
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckAquamarine
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckAquamarine
   name: аквамариновая водолазка с юбкой
   description: Слишком ярко!
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_aquamarine_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckAquamarine
+  - ClothingUniformJumpskirtTurtleneckAquamarine
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckWhite
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckWhite
   name: белая водолазка с юбкой
   description: Тепло и уютно.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_white_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckWhite
+  - ClothingUniformJumpskirtTurtleneckWhite
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckAzure
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckAzure
   name: голубая водолазка с юбкой
   description: Яркий оттенок синего.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_azure_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckAzure
+  - ClothingUniformJumpskirtTurtleneckAzure
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckYellow
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckYellow
   name: жёлтая водолазка с юбкой
   description: Наполнена счастьем.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_yellow_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckYellow
+  - ClothingUniformJumpskirtTurtleneckYellow
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckGreen
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckGreen
   name: зелёная водолазка с юбкой
   description: Дешёвый аналог водолазки Центрального Командования.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_green_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckGreen
+  - ClothingUniformJumpskirtTurtleneckGreen
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckBrown
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckBrown
   name: коричневая водолазка с юбкой
   description: Знаешь ли ты, почему я ношу красное? Оно хорошо скрывает следы крови! И я вижу, что ты одета в коричневое...
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_brown_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckBrown
+  - ClothingUniformJumpskirtTurtleneckBrown
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckRed
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckRed
   name: красная водолазка с юбкой
   description: Хорошо маскирует следы крови.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_red_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckRed
+  - ClothingUniformJumpskirtTurtleneckRed
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckOrange
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckOrange
   name: оранжевая водолазка с юбкой
   description: Я не буду это комментировать.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_orange_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckOrange
+  - ClothingUniformJumpskirtTurtleneckOrange
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckPink
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckPink
   name: розовая водолазка с юбкой
   description: И кто это будет носить?
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_pink_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckPink
+  - ClothingUniformJumpskirtTurtleneckPink
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckGrey
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckGrey
   name: серая водолазка с юбкой
   description: Грей стиль?
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_grey_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckGrey 
+  - ClothingUniformJumpskirtTurtleneckGrey
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckBlue
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckBlue
   name: синяя водолазка с юбкой
   description: Тёмный оттенок голубого.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_blue_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckBlue
+  - ClothingUniformJumpskirtTurtleneckBlue
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckPurple
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckPurple
   name: фиолетовая водолазка с юбкой
   description: Почувствуй себя учёным РНД.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_purple_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckPurple
+  - ClothingUniformJumpskirtTurtleneckPurple
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckBlack
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckBlack
   name: чёрная водолазка с юбкой
   description: Любимая одежда книжного червя.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_black_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckBlack
+  - ClothingUniformJumpskirtTurtleneckBlack
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckDarkBlue
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckDarkBlue
   name: тёмно-синяя водолазка с юбкой
   description: Для тех, кто любит косить под капитана.
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_darkblue_women.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckDarkBlue
+  - ClothingUniformJumpskirtTurtleneckDarkBlue
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckWhiteSleeveless
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckWhiteSleeveless
   name: белая водолазка с юбкой
   description: Практичная и удобная водолазка белого цвета. На бирке можно заметить "Modeling Agency Dar-Vaxed".
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_white_womensleeveless.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckWhiteSleeveless
+  - ClothingUniformJumpskirtTurtleneckWhiteSleeveless
 
 - type: selectableSet
-  id: ClothingSelectorADTClothingUniformJumpskirtTurtleneckBlackSleeveless
+  id: ClothingSelectorClothingUniformJumpskirtTurtleneckBlackSleeveless
   name: чёрная водолазка с юбкой
   description: Практичная и удобная водолазка чёрного цвета. На бирке можно заметить "Modeling Agency Dar-Vaxed".
   sprite:
     sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_black_womensleeveless.rsi
     state: icon
   content:
-  - ADTClothingUniformJumpskirtTurtleneckBlackSleeveless
+  - ClothingUniformJumpskirtTurtleneckBlackSleeveless
 
 - type: selectableSet
   id: ClothingSelectorClothingUniformJumpskirtTurtleneckSalat
