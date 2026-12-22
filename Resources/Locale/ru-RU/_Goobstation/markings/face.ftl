@@ -1,124 +1,124 @@
-﻿# Ported from Goob-station-Master (ru-RU\_Goobstation\markings\face.ftl)
-marking-FaceBindi = Р‘РёРЅРґРё
+# Ported from Goob-station-Master (ru-RU\_Goobstation\markings\face.ftl)
+marking-FaceBindi = Бинди
 
-marking-FaceBindi-bindi = Р‘РёРЅРґРё
+marking-FaceBindi-bindi = Бинди
 
-marking-FaceFullblush = РџРѕР»РЅС‹Р№ СЂСѓРјСЏРЅРµС†
+marking-FaceFullblush = Полный румянец
 
-marking-FaceFullblush-fullblush = РџРѕР»РЅС‹Р№ СЂСѓРјСЏРЅРµС†
+marking-FaceFullblush-fullblush = Полный румянец
 
-marking-FaceCheekspotRight = РџСЏС‚РЅРѕ РЅР° С‰РµРєРµ (РџСЂР°РІР°СЏ)
+marking-FaceCheekspotRight = Пятно на щеке (Правая)
 
-marking-FaceCheekspotRight-cheekspot_r = РџСЏС‚РЅРѕ РЅР° С‰РµРєРµ (РџСЂР°РІР°СЏ)
+marking-FaceCheekspotRight-cheekspot_r = Пятно на щеке (Правая)
 
-marking-FaceCheekspotLeft = РџСЏС‚РЅРѕ РЅР° С‰РµРєРµ (Р›РµРІР°СЏ)
+marking-FaceCheekspotLeft = Пятно на щеке (Левая)
 
-marking-FaceCheekspotLeft-cheekspot_l = РџСЏС‚РЅРѕ РЅР° С‰РµРєРµ (Р›РµРІР°СЏ)
+marking-FaceCheekspotLeft-cheekspot_l = Пятно на щеке (Левая)
 
-marking-FaceChesireRight = РЈР»С‹Р±РєР° Р§РµС€РёСЂР° (РџСЂР°РІР°СЏ)
+marking-FaceChesireRight = Улыбка Чешира (Правая)
 
-marking-FaceChesireRight-chesire_r = РЈР»С‹Р±РєР° Р§РµС€РёСЂР° (РџСЂР°РІР°СЏ)
+marking-FaceChesireRight-chesire_r = Улыбка Чешира (Правая)
 
-marking-FaceChesireLeft = РЈР»С‹Р±РєР° Р§РµС€РёСЂР° (Р›РµРІР°СЏ)
+marking-FaceChesireLeft = Улыбка Чешира (Левая)
 
-marking-FaceChesireLeft-chesire_l = РЈР»С‹Р±РєР° Р§РµС€РёСЂР° (Р›РµРІР°СЏ)
+marking-FaceChesireLeft-chesire_l = Улыбка Чешира (Левая)
 
-marking-FaceCrowRight = Р“СѓСЃРёРЅС‹Рµ Р»Р°РїРєРё (РџСЂР°РІР°СЏ)
+marking-FaceCrowRight = Гусиные лапки (Правая)
 
-marking-FaceCrowRight-crow_r = Р“СѓСЃРёРЅС‹Рµ Р»Р°РїРєРё (РџСЂР°РІР°СЏ)
+marking-FaceCrowRight-crow_r = Гусиные лапки (Правая)
 
-marking-FaceCrowLeft = Р“СѓСЃРёРЅС‹Рµ Р»Р°РїРєРё (Р›РµРІР°СЏ)
+marking-FaceCrowLeft = Гусиные лапки (Левая)
 
-marking-FaceCrowLeft-crow_l = Р“СѓСЃРёРЅС‹Рµ Р»Р°РїРєРё (Р›РµРІР°СЏ)
+marking-FaceCrowLeft-crow_l = Гусиные лапки (Левая)
 
-marking-FaceEarRight = РќР°РєР»Р°РґРєР° РЅР° СѓС…Рѕ (РџСЂР°РІР°СЏ)
+marking-FaceEarRight = Накладка на ухо (Правая)
 
-marking-FaceEarRight-ear_r = РќР°РєР»Р°РґРєР° РЅР° СѓС…Рѕ (РџСЂР°РІР°СЏ)
+marking-FaceEarRight-ear_r = Накладка на ухо (Правая)
 
-marking-FaceEarLeft = РќР°РєР»Р°РґРєР° РЅР° СѓС…Рѕ (Р›РµРІР°СЏ)
+marking-FaceEarLeft = Накладка на ухо (Левая)
 
-marking-FaceEarLeft-ear_l = РќР°РєР»Р°РґРєР° РЅР° СѓС…Рѕ (Р›РµРІР°СЏ)
+marking-FaceEarLeft-ear_l = Накладка на ухо (Левая)
 
-marking-FaceEyebrowRight = Р‘СЂРѕРІСЊ (РџСЂР°РІР°СЏ)
+marking-FaceEyebrowRight = Бровь (Правая)
 
-marking-FaceEyebrowRight-eyebrow_r = Р‘СЂРѕРІСЊ (РџСЂР°РІР°СЏ)
+marking-FaceEyebrowRight-eyebrow_r = Бровь (Правая)
 
-marking-FaceEyebrowLeft = Р‘СЂРѕРІСЊ (Р›РµРІР°СЏ)
+marking-FaceEyebrowLeft = Бровь (Левая)
 
-marking-FaceEyebrowLeft-eyebrow_l = Р‘СЂРѕРІСЊ (Р›РµРІР°СЏ)
+marking-FaceEyebrowLeft-eyebrow_l = Бровь (Левая)
 
-marking-FaceEyebrows = Р‘СЂРѕРІРё
+marking-FaceEyebrows = Брови
 
-marking-FaceEyebrows-eyebrows = Р‘СЂРѕРІРё
+marking-FaceEyebrows-eyebrows = Брови
 
-marking-FaceEyecornerRight = РЈРіРѕР» РіР»Р°Р·Р° (РџСЂР°РІР°СЏ)
+marking-FaceEyecornerRight = Угол глаза (Правая)
 
-marking-FaceEyecornerRight-eyecorner_r = РЈРіРѕР» РіР»Р°Р·Р° (РџСЂР°РІР°СЏ)
+marking-FaceEyecornerRight-eyecorner_r = Угол глаза (Правая)
 
-marking-FaceEyecornerLeft = РЈРіРѕР» РіР»Р°Р·Р° (Р›РµРІР°СЏ)
+marking-FaceEyecornerLeft = Угол глаза (Левая)
 
-marking-FaceEyecornerLeft-eyecorner_l = РЈРіРѕР» РіР»Р°Р·Р° (Р›РµРІР°СЏ)
+marking-FaceEyecornerLeft-eyecorner_l = Угол глаза (Левая)
 
-marking-FaceEyelashRight = Р РµСЃРЅРёС†Р° (РџСЂР°РІР°СЏ)
+marking-FaceEyelashRight = Ресница (Правая)
 
-marking-FaceEyelashRight-eyelash_r = Р РµСЃРЅРёС†Р° (РџСЂР°РІР°СЏ)
+marking-FaceEyelashRight-eyelash_r = Ресница (Правая)
 
-marking-FaceEyelashLeft = Р РµСЃРЅРёС†Р° (Р›РµРІР°СЏ)
+marking-FaceEyelashLeft = Ресница (Левая)
 
-marking-FaceEyelashLeft-eyelash_l = Р РµСЃРЅРёС†Р° (Р›РµРІР°СЏ)
+marking-FaceEyelashLeft-eyelash_l = Ресница (Левая)
 
-marking-FaceEyestripe = РџРѕР»РѕСЃР° РЅР° РіР»Р°Р·Сѓ
+marking-FaceEyestripe = Полоса на глазу
 
-marking-FaceEyestripe-eyestripe = РџРѕР»РѕСЃР° РЅР° РіР»Р°Р·Сѓ
+marking-FaceEyestripe-eyestripe = Полоса на глазу
 
-marking-FaceLipcornerRight = РЈРіРѕР» РіСѓР± (РџСЂР°РІР°СЏ)
+marking-FaceLipcornerRight = Угол губ (Правая)
 
-marking-FaceLipcornerRight-lipcorner_r = РЈРіРѕР» РіСѓР± (РџСЂР°РІР°СЏ)
+marking-FaceLipcornerRight-lipcorner_r = Угол губ (Правая)
 
-marking-FaceLipcornerLeft = РЈРіРѕР» РіСѓР± (Р›РµРІР°СЏ)
+marking-FaceLipcornerLeft = Угол губ (Левая)
 
-marking-FaceLipcornerLeft-lipcorner_l = РЈРіРѕР» РіСѓР± (Р›РµРІР°СЏ)
+marking-FaceLipcornerLeft-lipcorner_l = Угол губ (Левая)
 
-marking-FaceGlabella = РњРµР¶Р±СЂРѕРІСЊРµ
+marking-FaceGlabella = Межбровье
 
-marking-FaceGlabella-blabella = РњРµР¶Р±СЂРѕРІСЊРµ
+marking-FaceGlabella-blabella = Межбровье
 
-marking-FaceLowercheekRight = РќРёР¶РЅСЏСЏ С‡Р°СЃС‚СЊ С‰РµРєРё (РџСЂР°РІР°СЏ)
+marking-FaceLowercheekRight = Нижняя часть щеки (Правая)
 
-marking-FaceLowercheekRight-lowercheek_r = РќРёР¶РЅСЏСЏ С‡Р°СЃС‚СЊ С‰РµРєРё (РџСЂР°РІР°СЏ)
+marking-FaceLowercheekRight-lowercheek_r = Нижняя часть щеки (Правая)
 
-marking-FaceLowercheekLeft = РќРёР¶РЅСЏСЏ С‡Р°СЃС‚СЊ С‰РµРєРё (Р›РµРІР°СЏ)
+marking-FaceLowercheekLeft = Нижняя часть щеки (Левая)
 
-marking-FaceLowercheekLeft-lowercheek_l = РќРёР¶РЅСЏСЏ С‡Р°СЃС‚СЊ С‰РµРєРё (Р›РµРІР°СЏ)
+marking-FaceLowercheekLeft-lowercheek_l = Нижняя часть щеки (Левая)
 
-marking-FaceNosetape = Р›РµРЅС‚Р° РЅР° РЅРѕСЃСѓ
+marking-FaceNosetape = Лента на носу
 
-marking-FaceNosetape-nosetape = Р›РµРЅС‚Р° РЅР° РЅРѕСЃСѓ
+marking-FaceNosetape-nosetape = Лента на носу
 
-marking-FaceNosetip = РљРѕРЅС‡РёРє РЅРѕСЃР°
+marking-FaceNosetip = Кончик носа
 
-marking-FaceNosetip-nosetip = РљРѕРЅС‡РёРє РЅРѕСЃР°
+marking-FaceNosetip-nosetip = Кончик носа
 
-marking-FaceNosestripe = РџРѕР»РѕСЃР° РЅР° РЅРѕСЃСѓ
+marking-FaceNosestripe = Полоса на носу
 
-marking-FaceNosestripe-nosestripe = РџРѕР»РѕСЃР° РЅР° РЅРѕСЃСѓ
+marking-FaceNosestripe-nosestripe = Полоса на носу
 
-marking-FaceUnibrow = РњРѕРЅРѕР±СЂРѕРІСЊ
+marking-FaceUnibrow = Монобровь
 
-marking-FaceUnibrow-unibrow = РњРѕРЅРѕР±СЂРѕРІСЊ
+marking-FaceUnibrow-unibrow = Монобровь
 
-marking-FaceNeckSlim = РќР°РєР»Р°РґРєР° РЅР° С€РµСЋ (РўРѕРЅРєР°СЏ)
+marking-FaceNeckSlim = Накладка на шею (Тонкая)
 
-marking-FaceNeckSlim-neck_f = РќР°РєР»Р°РґРєР° РЅР° С€РµСЋ (РўРѕРЅРєР°СЏ)
+marking-FaceNeckSlim-neck_f = Накладка на шею (Тонкая)
 
-marking-FaceNeckWide = РќР°РєР»Р°РґРєР° РЅР° С€РµСЋ (РЁРёСЂРѕРєР°СЏ)
+marking-FaceNeckWide = Накладка на шею (Широкая)
 
-marking-FaceNeckWide-neck_m = РќР°РєР»Р°РґРєР° РЅР° С€РµСЋ (РЁРёСЂРѕРєР°СЏ)
+marking-FaceNeckWide-neck_m = Накладка на шею (Широкая)
 
-marking-FaceNeckSlimThick = РќР°РєР»Р°РґРєР° РЅР° С€РµСЋ (РўРѕРЅРєР°СЏ, РўРѕР»СЃС‚Р°СЏ)
+marking-FaceNeckSlimThick = Накладка на шею (Тонкая, Толстая)
 
-marking-FaceNeckSlimThick-neck_thick_f = РќР°РєР»Р°РґРєР° РЅР° С€РµСЋ (РўРѕРЅРєР°СЏ, РўРѕР»СЃС‚Р°СЏ)
+marking-FaceNeckSlimThick-neck_thick_f = Накладка на шею (Тонкая, Толстая)
 
-marking-FaceNeckWideThick = РќР°РєР»Р°РґРєР° РЅР° С€РµСЋ (РЁРёСЂРѕРєР°СЏ, РўРѕР»СЃС‚Р°СЏ)
+marking-FaceNeckWideThick = Накладка на шею (Широкая, Толстая)
 
-marking-FaceNeckWideThick-neck_thick_m = РќР°РєР»Р°РґРєР° РЅР° С€РµСЋ (РЁРёСЂРѕРєР°СЏ, РўРѕР»СЃС‚Р°СЏ)
+marking-FaceNeckWideThick-neck_thick_m = Накладка на шею (Широкая, Толстая)

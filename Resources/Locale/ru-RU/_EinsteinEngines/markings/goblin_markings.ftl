@@ -1,8 +1,8 @@
-﻿# Ported from Goob-station-Master (ru-RU\_EinsteinEngines\markings\goblin_markings.ftl)
-marking-GoblinTusksSmall = РњР°Р»РµРЅСЊРєРёРµ РєР»С‹РєРё
+# Ported from Goob-station-Master (ru-RU\_EinsteinEngines\markings\goblin_markings.ftl)
+marking-GoblinTusksSmall = Маленькие клыки
 
-marking-GoblinTusksSmall-goblin_tusks_small = РћСЃРЅРѕРІРЅРѕР№
+marking-GoblinTusksSmall-goblin_tusks_small = Основной
 
-marking-GoblinTusksBig = Р”Р»РёРЅРЅС‹Рµ РєР»С‹РєРё
+marking-GoblinTusksBig = Длинные клыки
 
-marking-GoblinTusksBig-goblin_tusks_big = РћСЃРЅРѕРІРЅРѕР№
+marking-GoblinTusksBig-goblin_tusks_big = Основной

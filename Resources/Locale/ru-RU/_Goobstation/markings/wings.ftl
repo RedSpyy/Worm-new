@@ -1,4 +1,4 @@
-﻿# Ported from Goob-station-Master (ru-RU\_Goobstation\markings\wings.ftl)
-marking-WingsRoboticMerciful = РњРёР»РѕСЃРµСЂРґРЅС‹Рµ СЂРѕР±РѕС‚РёР·РёСЂРѕРІР°РЅРЅС‹Рµ РєСЂС‹Р»СЊСЏ
+# Ported from Goob-station-Master (ru-RU\_Goobstation\markings\wings.ftl)
+marking-WingsRoboticMerciful = Милосердные роботизированные крылья
 
-marking-WingsMinimalistic = РњРёРЅРёРјР°Р»РёСЃС‚РёС‡РЅС‹Рµ РєСЂС‹Р»СЊСЏ
+marking-WingsMinimalistic = Минималистичные крылья
