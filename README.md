@@ -2,14 +2,6 @@
 
 Мы всегда рады помощи в разработке, если вы хотите внести свой вклад. Вы можете помочь нам, решая проблемы из списка открытых проблем или предлагая свои идеи.
 
-## Лицензия
-
-Весь код в этой кодовой базе распространяется под лицензией AGPL-3.0-or-later. Каждый файл содержит заголовки в соответствии со Спецификацией REUSE или отдельные файлы `.license`, которые указывают на опцию двойного лицензирования. Это двойное лицензирование предоставлено для упрощения процесса для проектов, которые не используют AGPL, позволяя им использовать соответствующие части кода по альтернативной лицензии. Вы можете ознакомиться с полным текстом лицензии в файле `AGPLv3.txt`.
-
-Большинство медиа-активов лицензированы по [CC-BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), если не указано иное. Информация о лицензии и авторских правах для активов находится в файле метаданных. [Пример](https://github.com/space-wizards/space-station-14/blob/master/Resources/Textures/Objects/Tools/crowbar.rsi/meta.json).
-
-Обратите внимание, что некоторые активы лицензированы по некоммерческой лицензии [CC-BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) или аналогичным некоммерческим лицензиям, и их необходимо удалить, если вы планируете использовать этот проект в коммерческих целях.
-
 ## Сборка
 
 1. Склонируйте этот репозиторий:
@@ -23,4 +15,25 @@ python RUN_THIS.py
 ```
 3. Скомпилируйте проект используя `dotnet build`
 
+## Лицензия
+
+Если не указано иное, весь код в этом репозитории распространяется по лицензии
+[GNU AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html).
+
+Большинство ассетов распространяются по лицензии
+[CC-BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/),
+если не указано иное. Лицензия и правообладатель каждого ассета указаны
+в его metadata-файле.
+
 Некоторые ассеты лицензированы под [CC-BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), если не указано иное. Ассеты имеют свою лицензию и авторские права в файле метаданных. [Пример](https://github.com/space-syndicate/space-station-14/blob/master/Resources/Textures/Objects/Tools/crowbar.rsi/meta.json).
+
+## Авторское право
+
+| Fork Name | Fork Repository | Code Used | Licence |
+| --------- | --------------- | --------- | ------- |
+| Wormix Station | https://github.com/Wormix-Station/space-station-14 | All folders and files labeled `_Wormix` | [MIT](LICENSE-MIT.txt) |
+| Trieste Port | https://github.com/Pixeltheaertist/Trieste-Port-14 | All folders and files labeled `_TP` | [MIT](LICENSE-MIT.txt) |
+| Erida | https://github.com/dead-space-server/EridaGoob | All folders and files labeled `_Erida` | [MIT](LICENSE-MIT.txt) |
+| Corvax WL | https://github.com/corvax-team/ss14-wl | All folders and files labeled `_WL`, `_CorvaxGoob`, `_CorvaxNext` | [AGPL-3](https://github.com/corvax-team/ss14-wl/blob/master/LICENSE.md) |
+| Forky Station | https://github.com/funky-station/forky-station | All folders and files labeled `_Forky` and `_Funkystation` | [MIT](LICENSE-MIT.txt) |
+| ADT | https://github.com/AdventureTimeSS14/space_station_ADT | All folders and files labeled `_ADT` | [AGPL-3](https://github.com/AdventureTimeSS14/space_station_ADT/blob/master/LICENSING.md) |
