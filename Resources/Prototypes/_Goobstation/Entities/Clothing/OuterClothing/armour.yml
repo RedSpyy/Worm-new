@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Ported from Goobstation fork, source path: _Goobstation/Entities/Clothing/OuterClothing/armour.yml
 
 - type: entity
   parent: [ClothingOuterArmorHoS, ClothingOuterStorageBase, BaseSecurityCommandContraband]
@@ -36,5 +35,4 @@
         Caustic: 0.65
   - type: ToggleableClothing
     clothingPrototype: ClothingHeadHatHoodWinterCapFancy
-
 

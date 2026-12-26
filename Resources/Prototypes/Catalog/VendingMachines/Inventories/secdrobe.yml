@@ -36,7 +36,6 @@
       ClothingHeadHelmetJustice: 1
       ClothingHeadHatPilotkaSec: 2
       ClothingHeadHelmetBasic: 2
-      ClothingHeadHelmetBasicAlt: 2
   - name: vending-machine-category-eyewear # WL-Changes
     icon: { entity: ClothingEyesBallisticSecurity }
     startingInventory:

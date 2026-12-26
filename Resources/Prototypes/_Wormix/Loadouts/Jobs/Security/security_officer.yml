@@ -6,14 +6,6 @@
 
 # Шея
 - type: loadout
-  id: ClothingNeckCWPSec
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: SeniorOfficer
-  equipment:
-    neck: ClothingNeckCWPSec
-
-- type: loadout
   id: ClothingNeckMantleVeteranSecurity
   effects:
   - !type:GroupLoadoutEffect
