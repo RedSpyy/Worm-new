@@ -1,0 +1,12 @@
+ent-ClothingHeadHatBeretCaptainWhite = белый берет капитана
+    .desc = Белый берет капитана, икона стиля.
+ent-ClothingHeadHatBeretSheriff = берет шерифа
+    .desc = Берет - фаворит, местных шерифов.
+ent-ClothingHeadHatCapcapWhite = белая фуражка капитана
+    .desc = Стильная белая фуражка капитана.
+ent-ClothingHeadHatCapcapSheriff = фуражка шерифа
+    .desc = Стильная фуражка шерифа.
+ent-ClothingHeadHelmetSilverMusician = серебряный DJ шлем
+    .desc = Старый серебряный шлем, принадлежащий участнику популярного музыкального дуэта. One more time?
+ent-ClothingHeadHelmetGoldenMusician = золотой DJ шлем
+    .desc = Старый золотой шлем, принадлежащий участнику популярного музыкального дуэта. Harder, better, faster, stronger.
