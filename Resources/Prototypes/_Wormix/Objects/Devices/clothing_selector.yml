@@ -37,15 +37,15 @@
         state: icon
   - type: SetSelector
     possibleSets:
-    - ClothingSelectorClothingNeckScarfLongRed
-    - ClothingSelectorClothingNeckScarfLongGreen
-    - ClothingSelectorClothingNeckScarfLongBlue
-    - ClothingSelectorClothingNeckScarfLongYellow
-    - ClothingSelectorClothingNeckScarfLongOrange
-    - ClothingSelectorClothingNeckScarfLongPink
-    - ClothingSelectorClothingNeckScarfLongPurple
-    - ClothingSelectorClothingNeckScarfLongBlack
-    - ClothingSelectorClothingNeckScarfLongWhite
+    - ClothingSelectorADTClothingNeckScarfLongRed
+    - ClothingSelectorADTClothingNeckScarfLongGreen
+    - ClothingSelectorADTClothingNeckScarfLongBlue
+    - ClothingSelectorADTClothingNeckScarfLongYellow
+    - ClothingSelectorADTClothingNeckScarfLongOrange
+    - ClothingSelectorADTClothingNeckScarfLongPink
+    - ClothingSelectorADTClothingNeckScarfLongPurple
+    - ClothingSelectorADTClothingNeckScarfLongBlack
+    - ClothingSelectorADTClothingNeckScarfLongWhite
 
 # Лицевые шарфы
 - type: entity

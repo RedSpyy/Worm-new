@@ -1,8 +1,8 @@
 # Шарфы
 - type: selectableSet
   id: ClothingSelectorClothingNeckScarfStripedRed
-  name: полосатый красный шарф
-  description: Стильный полосатый красный шарф. Идеальный зимний аксессуар для тех, у кого обострённое чувство моды и тех, кто просто не выносит холодного ветра на своей шее.
+  name: clothing-selector-neck-scarf-striped-red
+  description: clothing-selector-neck-scarf-striped-red-desc
   sprite:
     sprite: Clothing/Neck/Scarfs/red.rsi
     state: icon
@@ -11,8 +11,8 @@
 
 - type: selectableSet
   id: ClothingSelectorClothingNeckScarfStripedGreen
-  name: полосатый зелёный шарф
-  description: Стильный полосатый зелёный шарф. Идеальный зимний аксессуар для тех, у кого обострённое чувство моды и тех, кто просто не выносит холодного ветра на своей шее.
+  name: clothing-selector-neck-scarf-striped-green
+  description: clothing-selector-neck-scarf-striped-green-desc
   sprite:
     sprite: Clothing/Neck/Scarfs/green.rsi
     state: icon
@@ -21,8 +21,8 @@
 
 - type: selectableSet
   id: ClothingSelectorClothingNeckScarfStripedBlue
-  name: полосатый синий шарф
-  description: Стильный полосатый синий шарф. Идеальный зимний аксессуар для тех, у кого обострённое чувство моды и тех, кто просто не выносит холодного ветра на своей шее.
+  name: clothing-selector-neck-scarf-striped-blue
+  description: clothing-selector-neck-scarf-striped-blue-desc
   sprite:
     sprite: Clothing/Neck/Scarfs/blue.rsi
     state: icon
@@ -31,8 +31,8 @@
 
 - type: selectableSet
   id: ClothingSelectorClothingNeckScarfStripedBlack
-  name: полосатый чёрный шарф
-  description: Стильный полосатый чёрный шарф. Идеальный зимний аксессуар для тех, у кого обострённое чувство моды и тех, кто просто не выносит холодного ветра на своей шее.
+  name: clothing-selector-neck-scarf-striped-black
+  description: clothing-selector-neck-scarf-striped-black-desc
   sprite:
     sprite: Clothing/Neck/Scarfs/black.rsi
     state: icon
@@ -41,8 +41,8 @@
 
 - type: selectableSet
   id: ClothingSelectorClothingNeckScarfStripedBrown
-  name: полосатый коричневый шарф
-  description: Стильный полосатый коричневый шарф. Идеальный зимний аксессуар для тех, у кого обострённое чувство моды и тех, кто просто не выносит холодного ветра на своей шее.
+  name: clothing-selector-neck-scarf-striped-brown
+  description: clothing-selector-neck-scarf-striped-brown-desc
   sprite:
     sprite: Clothing/Neck/Scarfs/brown.rsi
     state: icon
@@ -51,8 +51,8 @@
 
 - type: selectableSet
   id: ClothingSelectorClothingNeckScarfStripedLightBlue
-  name: полосатый светло-синий шарф
-  description: Стильный полосатый светло-синий шарф. Идеальный зимний аксессуар для тех, у кого обострённое чувство моды и тех, кто просто не выносит холодного ветра на своей шее.
+  name: clothing-selector-neck-scarf-striped-lightblue
+  description: clothing-selector-neck-scarf-striped-lightblue-desc
   sprite:
     sprite: Clothing/Neck/Scarfs/lightblue.rsi
     state: icon
@@ -61,8 +61,8 @@
 
 - type: selectableSet
   id: ClothingSelectorClothingNeckScarfStripedOrange
-  name: полосатый оранжевый шарф
-  description: Стильный полосатый оранжевый шарф. Идеальный зимний аксессуар для тех, у кого обострённое чувство моды и тех, кто просто не выносит холодного ветра на своей шее.
+  name: clothing-selector-neck-scarf-striped-orange
+  description: clothing-selector-neck-scarf-striped-orange-desc
   sprite:
     sprite: Clothing/Neck/Scarfs/orange.rsi
     state: icon
@@ -71,8 +71,8 @@
 
 - type: selectableSet
   id: ClothingSelectorClothingNeckScarfStripedPurple
-  name: полосатый пурпурный шарф
-  description: Стильный полосатый пурпурный шарф. Идеальный зимний аксессуар для тех, у кого обострённое чувство моды и тех, кто просто не выносит холодного ветра на своей шее.
+  name: clothing-selector-neck-scarf-striped-purple
+  description: clothing-selector-neck-scarf-striped-purple-desc
   sprite:
     sprite: Clothing/Neck/Scarfs/purple.rsi
     state: icon
@@ -84,8 +84,8 @@
 # Длинные шарфы
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckScarfLongRed
-  name: длинный красный шарф
-  description: Длинный клетчатый шарф. Очень тёплый и приятный на ощупь.
+  name: clothing-selector-neck-scarf-long-red
+  description: clothing-selector-neck-scarf-long-red-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Scarfs/Red_long_scarf.rsi
     state: icon
@@ -94,8 +94,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckScarfLongGreen
-  name: длинный зелёный шарф
-  description: Длинный клетчатый шарф. Очень тёплый и приятный на ощупь.
+  name: clothing-selector-neck-scarf-long-green
+  description: clothing-selector-neck-scarf-long-green-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Scarfs/Green_long_scarf.rsi
     state: icon
@@ -104,8 +104,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckScarfLongBlue
-  name: длинный синий шарф
-  description: Длинный клетчатый шарф. Очень тёплый и приятный на ощупь.
+  name: clothing-selector-neck-scarf-long-blue
+  description: clothing-selector-neck-scarf-long-blue-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Scarfs/Blue_long_scarf.rsi
     state: icon
@@ -114,8 +114,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckScarfLongYellow
-  name: длинный жёлтый шарф
-  description: Длинный клетчатый шарф. Очень тёплый и приятный на ощупь.
+  name: clothing-selector-neck-scarf-long-yellow
+  description: clothing-selector-neck-scarf-long-yellow-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Scarfs/Yellow_long_scarf.rsi
     state: icon
@@ -124,8 +124,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckScarfLongOrange
-  name: длинный оранжевый шарф
-  description: Длинный клетчатый шарф. Очень тёплый и приятный на ощупь.
+  name: clothing-selector-neck-scarf-long-orange
+  description: clothing-selector-neck-scarf-long-orange-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Scarfs/Orange_long_scarf.rsi
     state: icon
@@ -134,8 +134,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckScarfLongPink
-  name: длинный розовый шарф
-  description: Длинный клетчатый шарф. Очень тёплый и приятный на ощупь.
+  name: clothing-selector-neck-scarf-long-pink
+  description: clothing-selector-neck-scarf-long-pink-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Scarfs/Pink_long_scarf.rsi
     state: icon
@@ -144,8 +144,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckScarfLongPurple
-  name: длинный пурпурный шарф
-  description: Длинный клетчатый шарф. Очень тёплый и приятный на ощупь.
+  name: clothing-selector-neck-scarf-long-purple
+  description: clothing-selector-neck-scarf-long-purple-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Scarfs/Purple_long_scarf.rsi
     state: icon
@@ -154,8 +154,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckScarfLongBlack
-  name: длинный чёрный шарф
-  description: Длинный клетчатый шарф. Очень тёплый и приятный на ощупь.
+  name: clothing-selector-neck-scarf-long-black
+  description: clothing-selector-neck-scarf-long-black-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Scarfs/Black_long_scarf.rsi
     state: icon
@@ -164,8 +164,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckScarfLongWhite
-  name: длинный белый шарф
-  description: Длинный клетчатый шарф. Очень тёплый и приятный на ощупь.
+  name: clothing-selector-neck-scarf-long-white
+  description: clothing-selector-neck-scarf-long-white-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Scarfs/White_long_scarf.rsi
     state: icon
@@ -177,8 +177,8 @@
 # Лицевые шарфы
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckFacescarfRed
-  name: красный лицевой шарф
-  description: Уютный красный лицевой шарф, который позволит держать ваше лицо в тепле. Можно носить как на лице, так и на шее.
+  name: clothing-selector-neck-scarf-face-red
+  description: clothing-selector-neck-scarf-face-red-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Facescarfs/facescarf_red.rsi
     state: icon
@@ -187,8 +187,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckFacescarfGreen
-  name: зелёный лицевой шарф
-  description: Уютный зелёный лицевой шарф, который позволит держать ваше лицо в тепле. Можно носить как на лице, так и на шее.
+  name: clothing-selector-neck-scarf-face-green
+  description: clothing-selector-neck-scarf-face-green-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Facescarfs/facescarf_green.rsi
     state: icon
@@ -197,8 +197,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckFacescarfBlue
-  name: синий лицевой шарф
-  description: Уютный синий лицевой шарф, который позволит держать ваше лицо в тепле. Можно носить как на лице, так и на шее.
+  name: clothing-selector-neck-scarf-face-blue
+  description: clothing-selector-neck-scarf-face-blue-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Facescarfs/facescarf_blue.rsi
     state: icon
@@ -207,8 +207,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckFacescarfOrange
-  name: оранжевый лицевой шарф
-  description: Уютный оранжевый лицевой шарф, который позволит держать ваше лицо в тепле. Можно носить как на лице, так и на шее.
+  name: clothing-selector-neck-scarf-face-orange
+  description: clothing-selector-neck-scarf-face-orange-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Facescarfs/facescarf_orange.rsi
     state: icon
@@ -217,8 +217,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckFacescarfPurple
-  name: фиолетовый лицевой шарф
-  description: Уютный фиолетовый лицевой шарф, который позволит держать ваше лицо в тепле. Можно носить как на лице, так и на шее.
+  name: clothing-selector-neck-scarf-face-purple
+  description: clothing-selector-neck-scarf-face-purple-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Facescarfs/facescarf_purple.rsi
     state: icon
@@ -227,8 +227,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckFacescarfGrey
-  name: серый лицевой шарф
-  description: Уютный серый лицевой шарф, который позволит держать ваше лицо в тепле. Можно носить как на лице, так и на шее.
+  name: clothing-selector-neck-scarf-face-grey
+  description: clothing-selector-neck-scarf-face-grey-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Facescarfs/facescarf_grey.rsi
     state: icon
@@ -237,8 +237,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckFacescarfBlack
-  name: чёрный лицевой шарф
-  description: Уютный чёрный лицевой шарф, который позволит держать ваше лицо в тепле. Можно носить как на лице, так и на шее.
+  name: clothing-selector-neck-scarf-face-black
+  description: clothing-selector-neck-scarf-face-black-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Facescarfs/facescarf_black.rsi
     state: icon
@@ -247,8 +247,8 @@
 
 - type: selectableSet
   id: ClothingSelectorADTClothingNeckFacescarfWhite
-  name: белый лицевой шарф
-  description: Уютный белый лицевой шарф, который позволит держать ваше лицо в тепле. Можно носить как на лице, так и на шее.
+  name: clothing-selector-neck-scarf-face-white
+  description: clothing-selector-neck-scarf-face-white-desc
   sprite:
     sprite: _ADT/Clothing/Neck/Facescarfs/facescarf_white.rsi
     state: icon
