@@ -33,28 +33,6 @@
     sprite: _NF/Clothing/OuterClothing/Coats/jacket_biker.rsi
 
 - type: entity
-  id: ClothingOuterCoatJacketJamrock
-  parent: ClothingOuterStorageBase
-  name: jamrock blazer
-  description: Welcome to jamrock.
-  components:
-  - type: Sprite
-    sprite: _NF/Clothing/OuterClothing/Coats/blazer_jamrock.rsi
-  - type: Clothing
-    sprite: _NF/Clothing/OuterClothing/Coats/blazer_jamrock.rsi
-
-- type: entity
-  id: ClothingOuterCoatBomberAerostatic
-  parent: ClothingOuterStorageBase
-  name: aerostatic bomber
-  description: When you wear it, you can always hear the sickest guitar solo in your mind.
-  components:
-  - type: Sprite
-    sprite: _NF/Clothing/OuterClothing/Coats/bomber_aerostatic.rsi
-  - type: Clothing
-    sprite: _NF/Clothing/OuterClothing/Coats/bomber_aerostatic.rsi
-
-- type: entity
   id: ClothingOuterCoatJacketLettermanBlue
   parent: ClothingOuterStorageBase
   name: blue letterman jacket

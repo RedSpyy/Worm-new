@@ -16,28 +16,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Ported from Goobstation fork, source path: _Goobstation/Entities/Clothing/OuterClothing/coats.yml
 
-- type: entity
-  parent: [ClothingOuterArmorHoS, ClothingOuterStorageBase, BaseSecurityCommandContraband]
-  id: ClothingOuterArmorHoSExperimental
-  name: head of security's experimental armored trenchcoat
-  description: A greatcoat enhanced with an experimental bluespace assisted alloy for some extra protection and style for those with a commanding presence.
-  components:
-  - type: Sprite
-    sprite: _Goobstation/Clothing/OuterClothing/Armor/hos_experimental_jacket.rsi
-  - type: Clothing
-    sprite: _Goobstation/Clothing/OuterClothing/Armor/hos_experimental_jacket.rsi
-
-- type: entity
-  parent: [ClothingOuterStorageBase, BaseCommandContraband]
-  id: ClothingOuterCoatHoPLong
-  name: hop's longcoat
-  description: A smart longcoat for the Head of Personnel.
-  components:
-  - type: Sprite
-    sprite: _Goobstation/Clothing/OuterClothing/Coats/hoplongcoat.rsi
-  - type: Clothing
-    sprite: _Goobstation/Clothing/OuterClothing/Coats/hoplongcoat.rsi
-#cap prestige coat gets storage so this one does too. Fuck it we ball.
 
 #outer command jacket
 
@@ -56,17 +34,6 @@
       coefficients:
         Caustic: 0.6
         Radiation: 0.6
-
-- type: entity
-  parent: [ClothingOuterArmorWarden, ClothingOuterStorageBase, BaseWardenContraband]
-  id: ClothingOuterCoatWardenBlue
-  name: warden's blue jacket
-  description: A sturdy, utilitarian jacket for those familiar with the brig.
-  components:
-  - type: Sprite
-    sprite: _Goobstation/Clothing/OuterClothing/Coats/wardenblue.rsi
-  - type: Clothing
-    sprite: _Goobstation/Clothing/OuterClothing/Coats/wardenblue.rsi
 
 #rd alt coat
 
