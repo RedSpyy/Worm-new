@@ -34,7 +34,6 @@
 - type: roleLoadout
   id: JobHeadOfPersonnel
   groups:
-  - HoPGloves # Wormix
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - GroupTankHarness
@@ -681,7 +680,6 @@
 - type: roleLoadout
   id: JobHeadOfSecurity
   groups:
-  - HeadofSecurityShoes # Wormix
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - HeadofSecurityHead
@@ -735,11 +733,8 @@
   - SurvivalSecurity
   - SecurityWeapon # Wormix-Edit
   - Trinkets
-  - Undershirt
   - WLNeck # WL-Changes: Neck add
-  - Underwear
   - WardenBadges # WL-Changes
-  - Socks
   - WardenJobTrinkets
   # Wormix-Edit
   - Undershirt
