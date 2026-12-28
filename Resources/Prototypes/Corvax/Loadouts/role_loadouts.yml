@@ -115,6 +115,7 @@
   - SecurityBeltFill
   # Wormix-Edit-end
   - SecurityShoes
+  - SecurityExtraHolster # Wormix-Edit
   - SurvivalSecurity
   - SecurityWeapon # Wormix-Edit
   - Trinkets
@@ -143,6 +144,7 @@
   - BrigmedicBackpack
   - BrigmedicOuterClothing
   - SecurityShoes # Wormix-Edit
+  - SecurityExtraHolster # Wormix-Edit
   - SurvivalMedical
   - SecurityWeapon # Wormix-Edit
   - Trinkets
@@ -170,6 +172,7 @@
   - SeniorOfficerBackpack
   - SeniorOfficerOuterClothing
   - SeniorOfficerShoes
+  - SecurityExtraHolster # Wormix-Edit
   # Wormix-Edit-start
   - SecurityBeltEmpty
   - SecurityBeltFill
