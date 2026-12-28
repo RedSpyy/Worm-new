@@ -232,8 +232,8 @@
   name: loadout-group-wrists
   minLimit: 0
   loadouts:
-  - RedworkSlab
-  - ClockworkSlab
+  #- RedworkSlab
+  #- ClockworkSlab
   - WatchGold
   - Watch
   - GoldRing
