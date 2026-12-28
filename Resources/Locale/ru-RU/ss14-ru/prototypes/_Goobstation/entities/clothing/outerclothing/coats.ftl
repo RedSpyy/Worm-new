@@ -6,3 +6,5 @@ ent-ClothingOuterCoatRDPurple = экспериментальный лабора�
     .desc = Соткан из экспериментальных тканей... но не выглядит более защищённым, чем обычный халат. Зато красивый.
 ent-ClothingOuterCoatRDPurpleOpened = экспериментальный лабораторный халат
     .desc = { ent-ClothingOuterStorageFoldableBaseOpened.desc }
+ent-ClothingOuterArmoredJacketCentralCommand = куртка Центрального командования
+    .desc = Парадная зелёная куртка-пальто с позолоченными наплечниками и высоким воротником.
