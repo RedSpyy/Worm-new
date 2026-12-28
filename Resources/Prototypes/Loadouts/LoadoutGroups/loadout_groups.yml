@@ -2192,12 +2192,14 @@
   id: CargoTechnicianJumpsuit
   name: loadout-group-cargo-technician-jumpsuit
   loadouts:
-  - CargoTechnicianJumpskirtMail
-  - CargoTechnicianJumpsuitMail
-  - CargoTechnicianOveralls
   - CargoTechnicianJumpsuit
   - CargoTechnicianJumpskirt
   - ClothingUniformJumpsuitPostman # WL-Changes
+  # Wormix-Edit-start
+  - CargoTechnicianJumpskirtMail
+  - CargoTechnicianJumpsuitMail
+  - CargoTechnicianOveralls
+  # Wormix-Edot-end
 # WL-Change-start
   - JumpsuitColorWhite
   - JumpskirtColorWhite

@@ -27,3 +27,7 @@ loadout-group-security-weapon = Личное оружие
 loadout-group-detective-belt = Детектив, пояс
 loadout-group-detective-shoes = Детектив, обувь
 loadout-group-detective-weapon = Личное оружие
+
+
+loadout-group-salvage-specialist-jumpsuit = Утилизатор, комбинезон
+loadout-group-salvage-specialist-neck = Утилизатор, шея
