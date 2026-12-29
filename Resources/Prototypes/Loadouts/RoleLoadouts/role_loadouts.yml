@@ -3,7 +3,6 @@
   id: JobCaptain
   groups:
   - CaptainGloves # Wormix
-  - CaptainMask # Wormix
   - CaptainShoes # Wormix
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout

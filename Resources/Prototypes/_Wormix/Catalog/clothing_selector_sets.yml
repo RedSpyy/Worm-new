@@ -502,16 +502,6 @@
   - ClothingUniformJumpsuitTurtleneckBlack
 
 - type: selectableSet
-  id: ClothingSelectorClothingUniformJumpsuitTurtleneckDarkBlue
-  name: тёмно-синяя водолазка
-  description: Для тех, кто любит косить под капитана.
-  sprite:
-    sprite: _ADT/Clothing/Uniforms/Jumpsuit/turtleneck_darkblue.rsi
-    state: icon
-  content:
-  - ClothingUniformJumpsuitTurtleneckDarkBlue
-
-- type: selectableSet
   id: ClothingSelectorClothingUniformJumpsuitTurtleneckWhiteSleeveless
   name: белая водолазка
   description: Практичная и удобная водолазка белого цвета. На бирке можно заметить "Modeling Agency Dar-Vaxed".
@@ -693,16 +683,6 @@
     state: icon
   content:
   - ClothingUniformJumpskirtTurtleneckBlack
-
-- type: selectableSet
-  id: ClothingSelectorClothingUniformJumpskirtTurtleneckDarkBlue
-  name: тёмно-синяя водолазка с юбкой
-  description: Для тех, кто любит косить под капитана.
-  sprite:
-    sprite: _ADT/Clothing/Uniforms/Jumpskirt/turtleneck_darkblue_women.rsi
-    state: icon
-  content:
-  - ClothingUniformJumpskirtTurtleneckDarkBlue
 
 - type: selectableSet
   id: ClothingSelectorClothingUniformJumpskirtTurtleneckWhiteSleeveless
