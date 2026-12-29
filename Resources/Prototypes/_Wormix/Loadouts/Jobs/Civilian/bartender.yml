@@ -1,0 +1,15 @@
+# Комбинезон
+- type: loadout
+  id: BartenderJumpskirtGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtBartender
+
+- type: loadout
+  id: BartenderJumpsuitGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitBartender
+
+- type: loadout
+  id: BartenderJumpsuitPurpleGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitBartenderPurple

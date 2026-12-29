@@ -52,7 +52,6 @@
       ClothingOuterSnake: 2
       ClothingOuterBlazerClassicLeather: 2 # WL-change: musician carpskin blazer
       ClothingOuterSuitPickle: 1
-      ClothingOuterPonchoClassicRobust: 1
       # WL-change-end
     contrabandInventory:
       ClothingOuterDogi: 1
@@ -84,7 +83,6 @@
       ClothingHeadHatCowboyWhite: 1
       ClothingHeadHatCowboyGrey: 1
       ClothingHeadHatWizardFake: 1
-      ClothingHeadHatCowboyBrownRobust: 1
     contrabandInventory:
       ClothingHeadHatRichard: 1
       ClothingHeadHatCowboyBountyHunter: 1

@@ -1,0 +1,37 @@
+# Шея
+- type: loadout # Goobstation - Ensembles
+  id: HeadOfPersonnelEnsemble
+  equipment:
+    neck: ClothingNeckEnsembleHeadOfPersonnel
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterHoP
+
+
+
+# Комбинезон
+- type: loadout # goob
+  id: HoPJumpsuitMilitary
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryHoP
+
+- type: loadout
+  id: HoPSummerShirt
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoPSummer
+
+
+
+# Верхняя одежда
+- type: loadout
+  id: HoPCoat
+  equipment:
+    outerClothing: ClothingOuterCoatHOP
+
+
+
+# Перчатки
+- type: loadout
+  id: HoPGloves
+  equipment:
+    gloves: ClothingHandsGlovesHop

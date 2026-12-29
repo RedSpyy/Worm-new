@@ -18,6 +18,8 @@
 
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
+
+# Капитан
 - type: loadoutGroup
   id: CaptainGloves
   name: loadout-group-captain-gloves
@@ -25,13 +27,7 @@
   maxLimit: 1
   loadouts:
   - CaptainGloves
-
-- type: loadoutGroup
-  id: CaptainMask
-  name: loadout-group-captain-mask
-  minLimit: 0
-  loadouts:
-  - CaptainMask
+  - CaptainGlovesWhite
 
 - type: loadoutGroup
   id: CaptainShoes
@@ -39,33 +35,151 @@
   minLimit: 1
   maxLimit: 1
   loadouts:
-  - CaptainLeatherShoes
-  - CaptainHeels
+  - BootsLaceup
+  - ElegantBlackShoes
+  - LeatherShoes
+  - ElegantBrownShoes
+  - WhiteShoes
+  - JackBoots
 
 - type: loadoutGroup
-  id: DetectiveGloves
-  name: loadout-group-detective-gloves
+  id: CaptainGlasses #WLHoPGlasses для капитана
+  name: loadout-group-captain-glasses
+  minLimit: 0
+  loadouts:
+  - HeadOfPersonnelGlassesCommand
+  - HeadOfPersonnelHudCommand
+  - HeadOfPersonnelSunglasses
+
+
+
+# Глава персонала
+- type: loadoutGroup
+  id: HoPGloves
+  name: loadout-group-hop-gloves
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+  - HoPGloves
+
+- type: loadoutGroup
+  id: HoPShoes
+  name: loadout-group-hop-shoes
   minLimit: 1
   maxLimit: 1
   loadouts:
-  - DetectiveGloves
+  - BrownShoes
+  - LeatherShoes
+  - BootsLaceup
+
+
+
+# ГСБ
+- type: loadoutGroup
+  id: HeadOfSecurityMask
+  name: loadout-group-hos-mask
+  minLimit: 0
+  loadouts:
+    - GasSwat
 
 - type: loadoutGroup
   id: HeadofSecurityShoes
   name: loadout-group-hos-shoes
   loadouts:
-  - JackBootsGoob
-  - SecurityWinterBootsGoob
+  - JackSecBoots # Corvax
+  - JackBoots
+  - JackBootsToeless
+  - CombatBoots
+  - BootsCowboyBlack
   - AdvancedJackBoots
+  - SecurityWinterBoots
+
+
+# Офицер СБ
+- type: loadoutGroup
+  id: SecurityNeck
+  name: loadout-group-security-neck
+  minLimit: 0
+  loadouts:
+  - ClothingNeckMantleVeteranSecurity
 
 - type: loadoutGroup
-  id: HoPGloves
-  name: loadout-group-hop-gloves
-  minLimit: 1
-  maxLimit: 1
+  id: SecurityEyes #WLHOSGlasses, но для сб в целом
+  name: loadout-group-security-eyes
+  minLimit: 0
   loadouts:
-  - HoPGloves
+  - HeadofSecurityGlassesSecurity
+  - HeadofSecurityHudSecurity
+  - HeadofSecurityEyepatchHudSecurity
+  - HeadofSecuritySunglasses
 
+- type: loadoutGroup
+  id: SecurityBeltEmpty
+  name: loadout-group-security-belt
+  loadouts:
+  - SecurityBeltEmpty
+  - SecurityWebbingEmpty
+  - TacticalHolster
+
+- type: loadoutGroup
+  id: SecurityExtraHolster
+  name: loadout-group-security-extra-holster
+  minLimit: 0
+  loadouts:
+  - HolsterDSS
+  - BlackHolster
+  - BrownHolster
+
+- type: loadoutGroup
+  id: SecurityWeapon
+  name: loadout-group-security-weapon
+  hidden: true
+  loadouts:
+  - SecurityWeaponMk58
+
+# Наполнение пояса
+- type: loadoutGroup
+  id: SecurityBeltFill
+  name: loadout-group-security-belt-fill
+  hidden: true
+  loadouts:
+  - SecurityBeltFillStandard
+
+
+# Детектив
+- type: loadoutGroup
+  id: DetectiveBelt
+  name: loadout-group-detective-belt
+  loadouts:
+  - BrownShoulderHolster
+  - BlackShoulderHolster
+  - SecurityBeltEmpty
+  - TacticalHolster
+  - BrownHolsterBelt
+  - BlackHolsterBelt
+  - HolsterDSSBelt
+
+- type: loadoutGroup
+  id: DetectiveShoes
+  name: loadout-group-detective-shoes
+  loadouts:
+    - BootsLaceup
+    - LeatherShoes
+    - BrownShoes
+    - DetectiveJackBoots
+    - JackBoots
+    - SecurityWinterBoots
+
+- type: loadoutGroup
+  id: DetectiveWeapon
+  name: loadout-group-detective-weapon
+  loadouts:
+    - DetectiveWeaponInspector
+    - SecurityWeaponMk58
+    #- SecurityWeaponDeckard
+    #- DetectiveWeaponEnergyMagnum
+
+# Утилизатор
 - type: loadoutGroup
   id: SalvageSpecialistJumpsuit
   name: loadout-group-salvage-specialist-jumpsuit
@@ -73,12 +187,9 @@
   - SalvageSpecialistJumpsuit
   - SalvageSpecialistJumpskirt
   - SalvageSpecialistOveralls
-  - SalvageSpecialistMJ
   - ShaftMinerJumpsuit # Wormix: no lavaland role here, available to salvage specialists
   - ShaftMinerJumpskirt
   - ShaftMinerOveralls
-  - ShaftMinerMJ
-  - LostFrontierProspectorSuit
 
 - type: loadoutGroup
   id: SalvageSpecialistNeck
@@ -87,10 +198,4 @@
   loadouts:
   - MinerCloak
 
-- type: loadoutGroup
-  id: SecurityNeck
-  name: loadout-group-security-neck
-  minLimit: 0
-  loadouts:
-  - ClothingNeckCWPSec
-  - ClothingNeckMantleVeteranSecurity
+

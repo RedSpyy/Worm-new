@@ -1,0 +1,20 @@
+# Комбинезон
+- type: loadout
+  id: CuratorJumpskirtGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCurator
+
+- type: loadout
+  id: CuratorJumpsuitGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCurator
+
+- type: loadout
+  id: LibrarianJumpskirtGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtLibrarian
+
+- type: loadout
+  id: LibrarianJumpsuitGoob
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitLibrarian

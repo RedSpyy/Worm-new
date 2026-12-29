@@ -1,0 +1,49 @@
+# Шея
+- type: loadout
+  id: CloakGreenCE # Goobstation
+  equipment:
+    neck: ClothingNeckCloakGreenCe # Goobstation
+  groupBy: "cecloak"
+
+- type: loadout
+  id: CloakWhiteCE # Goobstation?
+  equipment:
+    neck: ClothingNeckCloakWhiteCe # Goobstation
+  groupBy: "cecloak"
+
+- type: loadout
+  id: MantleOrangeCE # Goobstation?
+  equipment:
+    neck: ClothingNeckMantleOrangeCE # Goobstation
+
+- type: loadout # Goobstation - Ensembles
+  id: EnsembleChiefEngineerGreen
+  equipment:
+    neck: ClothingNeckEnsembleChiefEngineerGreen
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterCE
+  groupBy: "ce_ensemble"
+
+- type: loadout # Goobstation - Ensembles
+  id: EnsembleChiefEngineerWhite
+  equipment:
+    neck: ClothingNeckEnsembleChiefEngineerWhite
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterCE
+  groupBy: "ce_ensemble"
+
+
+# Комбинезон
+- type: loadout
+  id: CESummerShirt
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCESummer
+
+- type: loadout # goob
+  id: ChiefEngineerMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryEngineeringChief
+
+

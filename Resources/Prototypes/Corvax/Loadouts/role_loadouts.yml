@@ -14,6 +14,14 @@
   - WLLawyerGlasses # WL-Changes: Glasses add
   - Glasses # WL-Changes: Eyes add
   - GroupSpeciesBreathTool
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 #Law
 
@@ -29,6 +37,14 @@
   - Survival
   - Trinkets
   - GroupSpeciesBreathTool
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 # Engineering
 - type: roleLoadout
@@ -47,6 +63,14 @@
   - WLNeck # WL-Changes: Neck add
   - Glasses # WL-Changes: Eyes add
   - GroupSpeciesBreathTool
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 # Science
 - type: roleLoadout
@@ -66,6 +90,14 @@
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathTool
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 # Security
 - type: roleLoadout
@@ -74,17 +106,31 @@
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - PilotHead
+  - SecurityEyes # Wormix-Edit
   - PilotJumpsuit
   - SecurityBackpack
   - PilotOuterClothing
-  - SecurityBelt
+  # Wormix-Edit-start
+  - SecurityBeltEmpty
+  - SecurityBeltFill
+  # Wormix-Edit-end
   - SecurityShoes
+  - SecurityExtraHolster # Wormix-Edit
   - SurvivalSecurity
+  - SecurityWeapon # Wormix-Edit
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - PilotBadges # WL-Changes
   - GroupSpeciesBreathTool
   - Glasses # WL-Changes: Eyes add
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 - type: roleLoadout
   id: JobBrigmedic
@@ -97,13 +143,23 @@
   - BrigmedicGloves
   - BrigmedicBackpack
   - BrigmedicOuterClothing
-  - BrigmedicShoes
+  - SecurityShoes # Wormix-Edit
+  - SecurityExtraHolster # Wormix-Edit
   - SurvivalMedical
+  - SecurityWeapon # Wormix-Edit
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - BrigMedicBadges # WL-Changes
   - GroupSpeciesBreathTool
   - Glasses # WL-Changes: Eyes add
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 - type: roleLoadout
   id: JobSeniorOfficer
@@ -111,17 +167,31 @@
   # - Inventory # Corvax-Loadouts #Corvax-WL-Remove
   - FormInventory # WL-Changes: Form inventory loadout
   - SeniorOfficerHead
+  - SecurityEyes # Wormix-Edit
   - SeniorOfficerJumpsuit
   - SeniorOfficerBackpack
   - SeniorOfficerOuterClothing
   - SeniorOfficerShoes
-  - SeniorOfficerBelt
+  - SecurityExtraHolster # Wormix-Edit
+  # Wormix-Edit-start
+  - SecurityBeltEmpty
+  - SecurityBeltFill
+  # Wormix-Edit-end
   - SurvivalSecurity
+  - SecurityWeapon # Wormix-Edit
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - InstructorBadges # WL-Changes
   - GroupSpeciesBreathToolSecurity
   - Glasses # WL-Changes: Eyes add
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit
 
 # Medical
 - type: roleLoadout
@@ -142,3 +212,11 @@
   - Trinkets
   - WLNeck # WL-Changes: Neck add
   - GroupSpeciesBreathToolMedical
+  # Wormix-Edit
+  - Undershirt
+  - Underwear
+  - Socks
+  - Wrists
+  - WormixSponsorGroup
+  - WormixAnimals
+  # Wormix-Edit

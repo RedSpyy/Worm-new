@@ -116,23 +116,22 @@
         state: icon
   - type: SetSelector
     possibleSets:
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckAquamarine
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckWhite
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckAzure
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckYellow
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckGreen
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckBrown
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckRed
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckOrange
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckPink
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckGrey
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckBlue
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckPurple
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckBlack
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckDarkBlue
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckWhiteSleeveless
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckWhiteBlackSleeveless
-    - ClothingSelectorADTClothingUniformJumpsuitTurtleneckBlackSleeveless
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckAquamarine
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckWhite
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckAzure
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckYellow
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckGreen
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckBrown
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckRed
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckOrange
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckPink
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckGrey
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckBlue
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckPurple
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckBlack
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckWhiteSleeveless
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckWhiteBlackSleeveless
+    - ClothingSelectorClothingUniformJumpsuitTurtleneckBlackSleeveless
     - ClothingSelectorClothingUniformJumpsuitTurtleneckSalat
     - ClothingSelectorClothingUniformJumpsuitTurtleneckSalatblack
 
@@ -151,22 +150,21 @@
         state: icon
   - type: SetSelector
     possibleSets:
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckAquamarine
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckWhite
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckAzure
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckYellow
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckGreen
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckBrown
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckRed
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckOrange
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckPink
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckGrey
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckBlue
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckPurple
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckBlack
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckDarkBlue
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckWhiteSleeveless
-    - ClothingSelectorADTClothingUniformJumpskirtTurtleneckBlackSleeveless
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckAquamarine
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckWhite
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckAzure
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckYellow
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckGreen
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckBrown
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckRed
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckOrange
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckPink
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckGrey
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckBlue
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckPurple
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckBlack
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckWhiteSleeveless
+    - ClothingSelectorClothingUniformJumpskirtTurtleneckBlackSleeveless
     - ClothingSelectorClothingUniformJumpskirtTurtleneckSalat
 
 # Плавки

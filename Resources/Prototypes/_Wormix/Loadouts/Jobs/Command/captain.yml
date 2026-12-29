@@ -1,0 +1,81 @@
+# Головной убор
+- type: loadout
+  id: CaptainCapWhite
+  equipment:
+    head: ClothingHeadHatCapcapWhite
+
+- type: loadout
+  id: CaptainBeretWhite
+  equipment:
+    head: ClothingHeadHatBeretCaptainWhite
+
+
+
+# Шея
+- type: loadout # Goobstation - Ensembles
+  id: CaptainEnsemble
+  equipment:
+    neck: ClothingNeckEnsembleCaptain
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterCap
+
+- type: loadout
+  id: VeteranCaptainCloak
+  equipment:
+    neck: ClothingNeckCloakVetCap
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobCaptain
+      time: 360000 #100 hrs
+
+- type: loadout
+  id: CaptainCloakRoyal
+  equipment:
+    neck: ClothingNeckCloakRoyalCaptain
+
+
+
+# Комбинезон
+- type: loadout # goob
+  id: CaptainJumpsuitMilitary
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryCaptain
+
+- type: loadout
+  id: CaptainSummerShirt
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCaptainSummer
+
+- type: loadout
+  id: CaptainJumpsuitWhite
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitWhiteCaptain
+
+- type: loadout
+  id: CaptainJumpskirtWhite
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtWhiteCaptain
+
+
+
+# Верхняя одежда
+- type: loadout
+  id: CaptainWintercoatGoob
+  equipment:
+    outerClothing: ClothingOuterWinterCapArmored # Goob edit
+
+
+
+# Перчатки
+- type: loadout
+  id: CaptainGloves
+  equipment:
+    gloves: ClothingHandsGlovesCaptain
+
+- type: loadout
+  id: CaptainGlovesWhite
+  equipment:
+    gloves: ClothingHandsGlovesCaptainWhite

@@ -159,7 +159,6 @@
       ClothingUniformJumpsuitMercer: 1 # Goobstation
       ClothingNeckCloakBlackCloak: 1
       ADTClothingNeckGoldTie: 2
-      ClothingNeckFellForItAward: 1 # Goobstation
       BeePack: 3 # Wormix
       ADTMaskCoif: 2
       ClothingUniformJumpsuitTurtleneckTactick: 2 # _CorvaxGoob
@@ -241,8 +240,6 @@
       ClothingOuterTrenchcoatKhaki: 3 # WL-change: unarmored trenchcoats
       ClothingOuterCoatZeusJacket: 1 # Goobstation
       ClothingOuterCoatSyndieCapArmored: 1
-      ClothingOuterCoatJacketJamrock: 3 # NF
-      ClothingOuterCoatBomberAerostatic: 3 # NF
       ClothingOuterCoatJacketBiker: 3 # NF
       ClothingOuterCoatBomberPunkRed: 3 # NF
       ClothingOuterExplorerCoat: 2
@@ -295,8 +292,6 @@
       #ClothingHeadFishCap: 2 # WL-Changes: Clothing mates global change
       ClothingHeadRastaHat: 2
       # Wormix-End
-      # DO NOT ADD MORE, USE UNIFORM DYING
-      ClothingHeadHatPropeller: 2
       ClothingHeadEnglishHatBlue: 2
       ClothingHeadEnglishHatRed: 2
       ClothingHeadEnglishHatViolet: 2

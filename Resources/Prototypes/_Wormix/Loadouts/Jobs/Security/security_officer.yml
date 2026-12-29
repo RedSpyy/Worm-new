@@ -1,0 +1,94 @@
+# Головной убор
+- type: loadout
+  id: SideCap
+  equipment:
+    head: ClothingHeadHatPilotkaSec
+
+# Шея
+- type: loadout
+  id: ClothingNeckMantleVeteranSecurity
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: VeteranOfficer
+  equipment:
+    neck: ClothingNeckMantleVeteranSecurity
+
+
+
+# Комбинезон
+- type: loadout
+  id: VeteranOfficerBlackJumpsuit
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: VeteranOfficer
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitVeteranSecurity
+
+
+
+# Пояса
+- type: loadout
+  id: SecurityBeltEmpty
+  equipment:
+    belt: ClothingBeltSecurity
+
+- type: loadout
+  id: SecurityWebbingEmpty
+  equipment:
+    belt: ClothingBeltSecurityWebbing
+
+- type: loadout
+  id: TacticalHolster
+  equipment:
+    belt: ClothingBeltPistolHolster
+
+
+
+# Обувь
+- type: loadout
+  id: BootsCowboyBlack
+  equipment:
+    shoes: ClothingShoesBootsCowboyBlackFilled
+
+
+
+# Дополнительная кобура
+- type: loadout
+  id: HolsterDSS
+  equipment:
+    pocket1: ClothingBeltHolsterDSS
+
+- type: loadout
+  id: BlackHolster
+  equipment:
+    pocket1: ClothingBeltBlackHolster
+
+- type: loadout
+  id: BrownHolster
+  equipment:
+    pocket1: ClothingBeltBrownHolster
+
+
+
+# Личное оружие
+- type: loadout
+  id: SecurityWeaponMk58
+  dummyEntity: WeaponPistolMk58
+  storage:
+    back:
+    - WeaponPistolMk58
+    - MagazinePistol
+
+
+
+# Наполнение поясов
+- type: loadout
+  id: SecurityBeltFillStandard
+  dummyEntity: ClothingBeltSecurityFilled
+  storage:
+    belt:
+    - Stunbaton
+    - Handcuffs
+    - Tourniquet
+    - RadioHandheldSecurity
+    - Flash

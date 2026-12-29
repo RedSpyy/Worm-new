@@ -10,7 +10,6 @@
       MailBag: 2
       ClothingBackpackSatchelSalvage: 2
       ClothingBackpackSalvage: 2
-      ClothingBackpackMessengerSalvage: 2
       ClothingBackpackDuffelSalvage: 2
   - name: vending-machine-category-uniforms
     icon: { entity: ClothingUniformJumpsuitCargo }
@@ -22,7 +21,6 @@
       ClothingUniformMailCarrier: 2
       ClothingUniformSkirtMailCarrier: 2
       ClothingHeadMailCarrier: 2
-      ClothingBackpackMessengerMailman: 2
   - name: vending-machine-category-outerwear
     icon: { entity: ClothingOuterWinterCargo }
     startingInventory:

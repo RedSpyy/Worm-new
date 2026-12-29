@@ -1,0 +1,62 @@
+# Головной убор
+- type: loadout
+  id: DetectiveFedoraWhite
+  equipment:
+    head: ClothingHeadHatFedoraDetectiveWhite
+
+- type: loadout
+  id: HatUSSPInvestigator
+  equipment:
+    head: ClothingHeadHatUSSPInvestigator
+
+- type: loadout
+  id: DetectiveFedoraBrownOld
+  equipment:
+    head: ADTClothingHeadOldFedora
+
+
+
+# Пояс
+- type: loadout
+  id: BlackShoulderHolster
+  equipment:
+    belt: ClothingBeltBlackShoulderHolster
+
+- type: loadout
+  id: BrownShoulderHolster
+  equipment:
+    belt: ClothingBeltHolster
+
+- type: loadout
+  id: HolsterDSSBelt
+  equipment:
+    belt: ClothingBeltHolsterDSS
+
+- type: loadout
+  id: BlackHolsterBelt
+  equipment:
+    belt: ClothingBeltBlackHolster
+
+- type: loadout
+  id: BrownHolsterBelt
+  equipment:
+    belt: ClothingBeltBrownHolster
+
+
+
+# Обувь
+- type: loadout
+  id: DetectiveJackBoots
+  equipment:
+    shoes: ADTClothingShoesOldDetectiveBoots
+
+
+
+# Личное оружие
+- type: loadout
+  id: DetectiveWeaponInspector
+  dummyEntity: WeaponRevolverInspector
+  storage:
+    back:
+    - WeaponRevolverInspector
+    - SpeedLoaderMagnum

@@ -1,24 +1,24 @@
 # Service
-ent-ClothingUniformJumpsuitTeacher = С„РѕСЂРјР° СѓС‡РёС‚РµР»СЏ
-    .desc = РЎС‚СЂРѕРіР°СЏ С„РѕСЂРјР° СѓС‡РёС‚РµР»СЏ. РњРѕР¶РЅРѕ СЂР°СЃСЃС‚РµРіРЅСѓС‚СЊ.
+ent-ClothingUniformJumpsuitTeacher = форма учителя
+    .desc = Строгая форма учителя. Можно расстегнуть.
 
-ent-ClothingUniformJumpsuitTeacherOpen = С„РѕСЂРјР° СѓС‡РёС‚РµР»СЏ (СЂР°СЃСЃС‚С‘РіРЅСѓС‚Р°СЏ)
-    .desc = РЎС‚СЂРѕРіР°СЏ С„РѕСЂРјР° СѓС‡РёС‚РµР»СЏ, СЂР°СЃСЃС‚С‘РіРЅСѓС‚Р°СЏ.
+ent-ClothingUniformJumpsuitTeacherOpen = форма учителя (расстёгнутая)
+    .desc = Строгая форма учителя, расстёгнутая.
 
-ent-ClothingUniformJumpskirtTeacher = СЋР±РєР° СѓС‡РёС‚РµР»СЊРЅРёС†С‹
-    .desc = РЎС‚СЂРѕРіР°СЏ СЋР±РєР° СѓС‡РёС‚РµР»СЊРЅРёС†С‹.
+ent-ClothingUniformJumpskirtTeacher = юбка учительницы
+    .desc = Строгая юбка учительницы.
 
-ent-ClothingUniformJumpsuitPupil = С„РѕСЂРјР° СѓС‡РµРЅРёС†С‹
-    .desc = РђРєРєСѓСЂР°С‚РЅР°СЏ С€РєРѕР»СЊРЅР°СЏ С„РѕСЂРјР° РґР»СЏ РїСЂРёР»РµР¶РЅРѕР№ СѓС‡РµРЅРёС†С‹.
+ent-ClothingUniformJumpsuitPupil = форма ученицы
+    .desc = Аккуратная школьная форма для прилежной ученицы.
 
-ent-ClothingUniformJumpsuitRabbit = РєРѕСЃС‚СЋРј РєСЂРѕР»РёРєР°
-    .desc = РџСѓС€РёСЃС‚С‹Р№ РєРѕСЃС‚СЋРј РєСЂРѕР»РёРєР°. РџСЂС‹Рі-РїСЂС‹Рі!
+ent-ClothingUniformJumpsuitRabbit = костюм кролика
+    .desc = Пушистый костюм кролика. Прыг-прыг!
 
-ent-ClothingUniformJumpskirtSexyMaid = РїР»Р°С‚СЊРµ РіРѕСЂРЅРёС‡РЅРѕР№
-    .desc = РЎРјРµР»РѕРµ Рё РѕС‚РєСЂРѕРІРµРЅРЅРѕРµ РїР»Р°С‚СЊРµ РіРѕСЂРЅРёС‡РЅРѕР№. РљС‚Рѕ-С‚Рѕ СЃРµРіРѕРґРЅСЏ Р±СѓРґРµС‚ РЅР°РєР°Р·Р°РЅ...
+ent-ClothingUniformJumpskirtSexyMaid = платье горничной
+    .desc = Смелое и откровенное платье горничной. Кто-то сегодня будет наказан...
 
-ent-ClothingUniformJumpsuitPoliceman = РєРѕСЃС‚СЋРј РїРѕР»РёС†РµР№СЃРєРѕРіРѕ
-    .desc = РЎС‚СЂРѕРіР°СЏ РїРѕР»РёС†РµР№СЃРєР°СЏ С„РѕСЂРјР°. РЎС‚РѕСЏС‚СЊ, РЅРµРіРѕРґСЏР№!
+ent-ClothingUniformJumpsuitPoliceman = костюм полицейского
+    .desc = Строгая полицейская форма. Стоять, негодяй!
 # Sponsor
 # USSP
 

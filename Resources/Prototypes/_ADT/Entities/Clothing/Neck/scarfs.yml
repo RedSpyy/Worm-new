@@ -4,32 +4,32 @@
   name:  Base scarf
   description: Just base scarf...
   abstract: true
-
+  components:
+  - type: ToolRefinable
+    refineResult:
+    - id: MaterialCloth1
+      amount: 3
+  - type: PhysicalComposition
+    materialComposition:
+      Cloth: 150
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Fiber
+        Quantity: 20
 
 
 # Long scarf
-
 - type: entity
   parent: ADTClothingNeckScarfBase
   id: ADTClothingNeckScarfLongWhite
   name: long white scarf
   description: Stylish white checkered long scarf. An ideal winter accessory for those who are well versed in fashion, as well as for those who simply cannot stand when the cold wind blows around their neck.
   components:
-    - type: Sprite 
+    - type: Sprite
       sprite: _ADT/Clothing/Neck/Scarfs/White_long_scarf.rsi
-    - type: Clothing 
+    - type: Clothing
       sprite: _ADT/Clothing/Neck/Scarfs/White_long_scarf.rsi
-    - type: Butcherable
-      spawned:
-      - id: MaterialCloth1 
-        amount: 3
-    - type: SolutionContainerManager 
-      solutions:
-        food:
-          maxVol: 15
-          reagents:
-          - ReagentId: Fiber
-            Quantity: 15
 
 - type: entity
   parent: ADTClothingNeckScarfBase
@@ -37,21 +37,10 @@
   name: long purple scarf
   description: Stylish purple checkered long scarf. An ideal winter accessory for those who are well versed in fashion, as well as for those who simply cannot stand when the cold wind blows around their neck.
   components:
-    - type: Sprite 
+    - type: Sprite
       sprite: _ADT/Clothing/Neck/Scarfs/Purple_long_scarf.rsi
-    - type: Clothing 
+    - type: Clothing
       sprite: _ADT/Clothing/Neck/Scarfs/Purple_long_scarf.rsi
-    - type: Butcherable
-      spawned:
-      - id: MaterialCloth1 
-        amount: 3
-    - type: SolutionContainerManager 
-      solutions:
-        food:
-          maxVol: 15
-          reagents:
-          - ReagentId: Fiber
-            Quantity: 15
 
 - type: entity
   parent: ADTClothingNeckScarfBase
@@ -59,21 +48,10 @@
   name: long green scarf
   description: Stylish green checkered long scarf. An ideal winter accessory for those who are well versed in fashion, as well as for those who simply cannot stand when the cold wind blows around their neck.
   components:
-    - type: Sprite 
+    - type: Sprite
       sprite: _ADT/Clothing/Neck/Scarfs/Green_long_scarf.rsi
-    - type: Clothing 
+    - type: Clothing
       sprite: _ADT/Clothing/Neck/Scarfs/Green_long_scarf.rsi
-    - type: Butcherable
-      spawned:
-      - id: MaterialCloth1 
-        amount: 3
-    - type: SolutionContainerManager 
-      solutions:
-        food:
-          maxVol: 15
-          reagents:
-          - ReagentId: Fiber
-            Quantity: 15
 
 - type: entity
   parent: ADTClothingNeckScarfBase
@@ -81,21 +59,10 @@
   name: long Orange scarf
   description: Stylish Orange checkered long scarf. An ideal winter accessory for those who are well versed in fashion, as well as for those who simply cannot stand when the cold wind blows around their neck.
   components:
-    - type: Sprite 
+    - type: Sprite
       sprite: _ADT/Clothing/Neck/Scarfs/Orange_long_scarf.rsi
-    - type: Clothing 
+    - type: Clothing
       sprite: _ADT/Clothing/Neck/Scarfs/Orange_long_scarf.rsi
-    - type: Butcherable
-      spawned:
-      - id: MaterialCloth1 
-        amount: 3
-    - type: SolutionContainerManager 
-      solutions:
-        food:
-          maxVol: 15
-          reagents:
-          - ReagentId: Fiber
-            Quantity: 15
 
 - type: entity
   parent: ADTClothingNeckScarfBase
@@ -103,21 +70,10 @@
   name: long Yellow scarf
   description: Stylish Yellow checkered long scarf. An ideal winter accessory for those who are well versed in fashion, as well as for those who simply cannot stand when the cold wind blows around their neck.
   components:
-    - type: Sprite 
+    - type: Sprite
       sprite: _ADT/Clothing/Neck/Scarfs/Yellow_long_scarf.rsi
-    - type: Clothing 
+    - type: Clothing
       sprite: _ADT/Clothing/Neck/Scarfs/Yellow_long_scarf.rsi
-    - type: Butcherable
-      spawned:
-      - id: MaterialCloth1 
-        amount: 3
-    - type: SolutionContainerManager 
-      solutions:
-        food:
-          maxVol: 15
-          reagents:
-          - ReagentId: Fiber
-            Quantity: 15
 
 - type: entity
   parent: ADTClothingNeckScarfBase
@@ -125,21 +81,10 @@
   name: long red scarf
   description: Stylish red checkered long scarf. An ideal winter accessory for those who are well versed in fashion, as well as for those who simply cannot stand when the cold wind blows around their neck.
   components:
-    - type: Sprite 
+    - type: Sprite
       sprite: _ADT/Clothing/Neck/Scarfs/Red_long_scarf.rsi
-    - type: Clothing 
+    - type: Clothing
       sprite: _ADT/Clothing/Neck/Scarfs/Red_long_scarf.rsi
-    - type: Butcherable
-      spawned:
-      - id: MaterialCloth1 
-        amount: 3
-    - type: SolutionContainerManager 
-      solutions:
-        food:
-          maxVol: 15
-          reagents:
-          - ReagentId: Fiber
-            Quantity: 15
 
 - type: entity
   parent: ADTClothingNeckScarfBase
@@ -147,21 +92,10 @@
   name: long blue scarf
   description: Stylish blue checkered long scarf. An ideal winter accessory for those who are well versed in fashion, as well as for those who simply cannot stand when the cold wind blows around their neck.
   components:
-    - type: Sprite 
+    - type: Sprite
       sprite: _ADT/Clothing/Neck/Scarfs/Blue_long_scarf.rsi
-    - type: Clothing 
+    - type: Clothing
       sprite: _ADT/Clothing/Neck/Scarfs/Blue_long_scarf.rsi
-    - type: Butcherable
-      spawned:
-      - id: MaterialCloth1 
-        amount: 3
-    - type: SolutionContainerManager 
-      solutions:
-        food:
-          maxVol: 15
-          reagents:
-          - ReagentId: Fiber
-            Quantity: 15
 
 - type: entity
   parent: ADTClothingNeckScarfBase
@@ -169,21 +103,10 @@
   name: long pink scarf
   description: Stylish pink checkered long scarf. An ideal winter accessory for those who are well versed in fashion, as well as for those who simply cannot stand when the cold wind blows around their neck.
   components:
-    - type: Sprite 
+    - type: Sprite
       sprite: _ADT/Clothing/Neck/Scarfs/Pink_long_scarf.rsi
-    - type: Clothing 
+    - type: Clothing
       sprite: _ADT/Clothing/Neck/Scarfs/Pink_long_scarf.rsi
-    - type: Butcherable
-      spawned:
-      - id: MaterialCloth1 
-        amount: 3
-    - type: SolutionContainerManager 
-      solutions:
-        food:
-          maxVol: 15
-          reagents:
-          - ReagentId: Fiber
-            Quantity: 15
 
 - type: entity
   parent: ADTClothingNeckScarfBase
@@ -191,18 +114,7 @@
   name: long black scarf
   description: Stylish black checkered long scarf. An ideal winter accessory for those who are well versed in fashion, as well as for those who simply cannot stand when the cold wind blows around their neck.
   components:
-    - type: Sprite 
+    - type: Sprite
       sprite: _ADT/Clothing/Neck/Scarfs/Black_long_scarf.rsi
-    - type: Clothing 
+    - type: Clothing
       sprite: _ADT/Clothing/Neck/Scarfs/Black_long_scarf.rsi
-    - type: Butcherable
-      spawned:
-      - id: MaterialCloth1 
-        amount: 3
-    - type: SolutionContainerManager 
-      solutions:
-        food:
-          maxVol: 15
-          reagents:
-          - ReagentId: Fiber
-            Quantity: 15

@@ -47,7 +47,6 @@
   id: ChiefMedicalOfficerJumpsuit
   name: loadout-group-chief-medical-officer-jumpsuit
   loadouts:
-  - CMOMJ
   - ChiefMedicalOfficerJumpsuit
   - ChiefMedicalOfficerJumpskirt
   - ChiefMedicalOfficerTurtleneckJumpsuit
@@ -115,7 +114,6 @@
   id: MedicalDoctorJumpsuit
   name: loadout-group-medical-doctor-jumpsuit
   loadouts:
-  - MedicMJ
   - MedicalDoctorJumpsuit
   - MedicalDoctorJumpskirt
   - SeniorPhysicianJumpsuit
@@ -153,7 +151,6 @@
   id: MedicalInternJumpsuit
   name: loadout-group-medical-intern-jumpsuit
   loadouts:
-  - MedicMJ
   - WhiteJumpsuit
   - WhiteJumpskirt
 
@@ -169,7 +166,6 @@
   id: ChemistJumpsuit
   name: loadout-group-chemist-jumpsuit
   loadouts:
-  - ChemistMJ
   - ChemistJumpsuit
   - ChemistJumpskirt
 
@@ -210,7 +206,6 @@
   id: ParamedicJumpsuit
   name: loadout-group-paramedic-jumpsuit
   loadouts:
-  - ParamedMJ
   - ParamedicJumpsuit
   - ParamedicJumpskirt
 

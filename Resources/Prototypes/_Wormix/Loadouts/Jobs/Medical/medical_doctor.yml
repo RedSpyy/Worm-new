@@ -1,0 +1,5 @@
+# Комбинезон
+- type: loadout # goob
+  id: MedicMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryMedicalDoctor

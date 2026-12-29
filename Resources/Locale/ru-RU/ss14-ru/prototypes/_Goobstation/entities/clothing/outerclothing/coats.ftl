@@ -1,0 +1,10 @@
+ent-ClothingOuterCoatZeusJacket = куртка Зевс
+    .desc = Заставляет захотеть бросить ближайшего прохожего в летающий вертолёт.
+ent-ClothingOuterDavidsJacket = куртка парамедика
+    .desc = Ярко-жёлтая сигнальная куртка, любимая парамедиками конца XXI века.
+ent-ClothingOuterCoatRDPurple = экспериментальный лабораторный халат
+    .desc = Соткан из экспериментальных тканей... но не выглядит более защищённым, чем обычный халат. Зато красивый.
+ent-ClothingOuterCoatRDPurpleOpened = экспериментальный лабораторный халат
+    .desc = { ent-ClothingOuterStorageFoldableBaseOpened.desc }
+ent-ClothingOuterArmoredJacketCentralCommand = куртка Центрального командования
+    .desc = Парадная зелёная куртка-пальто с позолоченными наплечниками и высоким воротником.

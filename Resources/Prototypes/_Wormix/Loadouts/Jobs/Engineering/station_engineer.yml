@@ -1,0 +1,10 @@
+# Комбинезон
+- type: loadout # goob
+  id: EngiMJ
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryEngineering
+
+- type: loadout
+  id: StationEngineerJumpsuitCasual
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCasualEngineer
