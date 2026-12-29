@@ -70,7 +70,7 @@
       collection: SMGDrop
   # Goobstation edit end
   # White-List components
-  - type: GunStandingRequired
+  #- type: GunStandingRequired # Wormix-Edit
   - type: Execution
   - type: Tag
     tags:

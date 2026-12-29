@@ -12,7 +12,7 @@
     minAngle: 21
     maxAngle: 32
   #WL-Changes start
-  - type: GunStandingRequired
+  #- type: GunStandingRequired # Wormix-Edit
   - type: MeleeWeapon
     wideAnimationRotation: 135
     damage:
