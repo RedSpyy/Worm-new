@@ -90,3 +90,27 @@
   id: 6
   time: '2026-12-26T00:00:42.0000000+00:00'
   url: https://github.com/Wormix-Station/space-station-14/pull/38
+- author: sablerti
+  changes:
+  - message: Двуспальная кровать — два персонажа на одной кровати, одиночные и двойные
+      простыни, construction-рецепт.
+    type: Add
+  - message: Стазис-операционный стол (замедление метаболизма + хирургия) и плата
+      StasisOperatingTableCircuitboard в медицинском латhe.
+    type: Add
+  - message: Торговые автоматы CapitanDrobe, Weeb, Fitness, Sweettoof.
+    type: Add
+  - message: 'Декор: постеры, баннеры, вазоны, вазы, напольные светильники, настенные
+      часы, кулер, CD-стойка, живая изгородь; random-спавнеры постеров и автоматов.'
+    type: Add
+  - message: Плюши catplushie (8 вариантов) и новые плюши в _Backmen/_Goobstation.
+    type: Add
+  - message: Леденцы, снеки, напитки и картонные упаковки, ингредиенты, реагенты.
+    type: Add
+  - message: 'Плитки: 161 новая в _Orion и пак Hybrisa (_RMC14).'
+    type: Add
+  - message: ExecutiveIDCard, админский кейс BriefcaseCentcomm, окно TintedWindowTransparent.
+    type: Add
+  id: 7
+  time: '2026-12-29T15:49:28.0000000+00:00'
+  url: https://github.com/Wormix-Station/space-station-14/pull/40
